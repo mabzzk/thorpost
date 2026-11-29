@@ -1,27 +1,27 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "month": 11,
-  "day": 28,
+  "day": 29,
   "events": [
     {
-      "year": 1821,
-      "text": "Panama Independence Day: Panama separates from Spain and joins Gran Colombia.",
-      "url": "https://en.wikipedia.org/wiki/Public_holidays_in_Panama",
-      "thumbnail": "",
+      "year": 1777,
+      "text": "San Jose, California, is founded as Pueblo de San José de Guadalupe by José Joaquín Moraga. It is the first civilian settlement, or pueblo, in Alta California.",
+      "url": "https://en.wikipedia.org/wiki/San_Jose%2C_California",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Valencia_Hotel%2C_Santana_Row_%28cropped%29.jpg/330px-Valencia_Hotel%2C_Santana_Row_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1918,
-      "text": "The Soviet Forces move against Estonia when the 6th Red Rifle Division strikes the border town of Narva, marking the beginning of the Estonian War of Independence.",
-      "url": "https://en.wikipedia.org/wiki/Soviet_westward_offensive_of_1918%E2%80%931919",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Polish-soviet_propaganda_poster_1920.jpg/330px-Polish-soviet_propaganda_poster_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1877,
+      "text": "Thomas Edison demonstrates his phonograph for the first time.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Edison",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/330px-Thomas_Edison2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1971,
-      "text": "Fred Quilt, a leader of the Tsilhqot'in First Nation suffers severe abdominal injuries allegedly caused by Royal Canadian Mounted Police officers; he dies two days later.",
-      "url": "https://en.wikipedia.org/wiki/Tsilhqot%CA%BCin",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Chilcotin_horse.jpg/330px-Chilcotin_horse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1963,
+      "text": "U.S. President Lyndon B. Johnson establishes the Warren Commission to investigate the assassination of President John F. Kennedy.",
+      "url": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg/330px-Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

@@ -1,30 +1,30 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "today": {
-    "date": "2026-11-28",
-    "symbol": "cloudy",
-    "temp_max": 4.4,
-    "temp_min": 0.2,
-    "wind_speed": 4.8,
-    "precipitation": 0.0
+    "date": "2026-11-29",
+    "symbol": "heavyrain",
+    "temp_max": 4.0,
+    "temp_min": 2.2,
+    "wind_speed": 5.1,
+    "precipitation": 10.9
   },
   "tomorrow": {
-    "date": "2026-11-29",
-    "symbol": "lightrain",
-    "temp_max": 4.4,
-    "temp_min": 3.8,
-    "wind_speed": 6.1,
-    "precipitation": 7.2
+    "date": "2026-11-30",
+    "symbol": "cloudy",
+    "temp_max": 7.6,
+    "temp_min": 3.6,
+    "wind_speed": 6.0,
+    "precipitation": 0.3
   },
   "water": {
-    "ocean": 4.5
+    "ocean": 3.4
   },
   "sun": {
-    "sunrise": "08:41",
-    "sunset": "15:33"
+    "sunrise": "08:43",
+    "sunset": "15:32"
   },
-  "remark": "Overskyet, men rolig. Ta på en jakke og gå ut uansett, Thor.",
-  "thought": "En klok mann snakker fordi han har noe å si; en tosk fordi han må si noe. – Platon",
+  "remark": "Styrtregn! Perfekt dag for en god kopp kaffe og en god bok hjemme.",
+  "thought": "Det er i motgang vi finner ut hvem vi virkelig er.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-11-28"
+  "pollen_updated": "2026-11-29"
 }

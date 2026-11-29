@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "season": "2026-2027",
   "badge_url": "",
   "recent_results": [
@@ -104,6 +104,28 @@
     },
     {
       "pos": 5,
+      "team": "Brentford FC",
+      "played": 12,
+      "won": 5,
+      "drawn": 5,
+      "lost": 2,
+      "gd": 13,
+      "points": 20,
+      "is_spurs": false
+    },
+    {
+      "pos": 6,
+      "team": "Leeds United FC",
+      "played": 12,
+      "won": 5,
+      "drawn": 5,
+      "lost": 2,
+      "gd": 8,
+      "points": 20,
+      "is_spurs": false
+    },
+    {
+      "pos": 7,
       "team": "AFC Bournemouth",
       "played": 11,
       "won": 5,
@@ -111,28 +133,6 @@
       "lost": 3,
       "gd": 4,
       "points": 18,
-      "is_spurs": false
-    },
-    {
-      "pos": 6,
-      "team": "Brentford FC",
-      "played": 11,
-      "won": 4,
-      "drawn": 5,
-      "lost": 2,
-      "gd": 9,
-      "points": 17,
-      "is_spurs": false
-    },
-    {
-      "pos": 7,
-      "team": "Leeds United FC",
-      "played": 11,
-      "won": 4,
-      "drawn": 5,
-      "lost": 2,
-      "gd": 5,
-      "points": 17,
       "is_spurs": false
     },
     {
@@ -170,23 +170,23 @@
     },
     {
       "pos": 11,
+      "team": "Aston Villa FC",
+      "played": 12,
+      "won": 3,
+      "drawn": 6,
+      "lost": 3,
+      "gd": -3,
+      "points": 15,
+      "is_spurs": false
+    },
+    {
+      "pos": 12,
       "team": "Hull City AFC",
       "played": 11,
       "won": 3,
       "drawn": 5,
       "lost": 3,
       "gd": 2,
-      "points": 14,
-      "is_spurs": false
-    },
-    {
-      "pos": 12,
-      "team": "Aston Villa FC",
-      "played": 11,
-      "won": 3,
-      "drawn": 5,
-      "lost": 3,
-      "gd": -3,
       "points": 14,
       "is_spurs": false
     },
@@ -214,34 +214,34 @@
     },
     {
       "pos": 15,
-      "team": "Coventry City FC",
-      "played": 11,
-      "won": 4,
-      "drawn": 0,
-      "lost": 7,
-      "gd": -8,
+      "team": "Ipswich Town FC",
+      "played": 12,
+      "won": 3,
+      "drawn": 3,
+      "lost": 6,
+      "gd": -7,
       "points": 12,
       "is_spurs": false
     },
     {
       "pos": 16,
+      "team": "Coventry City FC",
+      "played": 12,
+      "won": 4,
+      "drawn": 0,
+      "lost": 8,
+      "gd": -11,
+      "points": 12,
+      "is_spurs": false
+    },
+    {
+      "pos": 17,
       "team": "Fulham FC",
       "played": 11,
       "won": 2,
       "drawn": 5,
       "lost": 4,
       "gd": -2,
-      "points": 11,
-      "is_spurs": false
-    },
-    {
-      "pos": 17,
-      "team": "Ipswich Town FC",
-      "played": 11,
-      "won": 3,
-      "drawn": 2,
-      "lost": 6,
-      "gd": -7,
       "points": 11,
       "is_spurs": false
     },
@@ -259,11 +259,11 @@
     {
       "pos": 19,
       "team": "Manchester United FC",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "drawn": 5,
-      "lost": 5,
-      "gd": -9,
+      "lost": 6,
+      "gd": -13,
       "points": 8,
       "is_spurs": false
     },
