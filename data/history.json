@@ -1,27 +1,27 @@
 {
-  "updated": "2026-11-30",
-  "month": 11,
-  "day": 30,
+  "updated": "2026-12-01",
+  "month": 12,
+  "day": 1,
   "events": [
     {
-      "year": 1853,
-      "text": "Crimean War: Battle of Sinop: The Imperial Russian Navy under Pavel Nakhimov destroys the Ottoman fleet under Osman Pasha at Sinop, a sea port in northern Turkey.",
-      "url": "https://en.wikipedia.org/wiki/Crimean_War",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/William_Simpson_-_Attack_on_the_Malakoff.jpg/330px-William_Simpson_-_Attack_on_the_Malakoff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1913,
+      "text": "The Buenos Aires Metro, the first underground railway system in the Southern Hemisphere and in Latin America, begins operation.",
+      "url": "https://en.wikipedia.org/wiki/Buenos_Aires_Underground",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bolivar_de_noche.jpg/330px-Bolivar_de_noche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1954,
-      "text": "In Sylacauga, Alabama, United States, the Hodges meteorite crashes through a roof and hits a woman taking an afternoon nap; this is the only documented case in the Western Hemisphere of a human being hit by a rock from space.",
-      "url": "https://en.wikipedia.org/wiki/Sylacauga%2C_Alabama",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sylacauga_Alabama.JPG/330px-Sylacauga_Alabama.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1955,
+      "text": "American Civil Rights Movement: In Montgomery, Alabama, seamstress Rosa Parks refuses to give up her bus seat to a white man and is arrested for violating the city's racial segregation laws, an incident which leads to that city's bus boycott.",
+      "url": "https://en.wikipedia.org/wiki/Civil_rights_movement",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg/330px-Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1999,
-      "text": "Exxon and Mobil sign a US$73.7 billion agreement to merge, thus creating ExxonMobil, the world's largest company.",
-      "url": "https://en.wikipedia.org/wiki/ExxonMobil",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cube_xom_mine.png/330px-Cube_xom_mine.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1988,
+      "text": "Benazir Bhutto, is named as the Prime Minister of Pakistan, becoming the first female leader to lead a Muslim nation.",
+      "url": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg/330px-Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
