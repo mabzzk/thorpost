@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "season": "2026-2027",
   "badge_url": "",
   "recent_results": [
@@ -203,6 +203,17 @@
     },
     {
       "pos": 14,
+      "team": "Coventry City FC",
+      "played": 13,
+      "won": 5,
+      "drawn": 0,
+      "lost": 8,
+      "gd": -9,
+      "points": 15,
+      "is_spurs": false
+    },
+    {
+      "pos": 15,
       "team": "Nottingham Forest FC",
       "played": 12,
       "won": 3,
@@ -213,24 +224,13 @@
       "is_spurs": false
     },
     {
-      "pos": 15,
+      "pos": 16,
       "team": "Ipswich Town FC",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 3,
-      "lost": 6,
-      "gd": -7,
-      "points": 12,
-      "is_spurs": false
-    },
-    {
-      "pos": 16,
-      "team": "Coventry City FC",
-      "played": 12,
-      "won": 4,
-      "drawn": 0,
-      "lost": 8,
-      "gd": -11,
+      "lost": 7,
+      "gd": -9,
       "points": 12,
       "is_spurs": false
     },

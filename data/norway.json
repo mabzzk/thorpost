@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "team": "Herrelandslaget",
   "matches": [
     {
@@ -11,7 +11,7 @@
       "venue": "",
       "odds": {
         "home_pct": 31.7,
-        "away_pct": 41.3,
+        "away_pct": 41.4,
         "draw_pct": 27.0
       }
     }
