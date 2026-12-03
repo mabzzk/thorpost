@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "month": 12,
-  "day": 2,
+  "day": 3,
   "events": [
     {
-      "year": 1865,
-      "text": "Alabama ratifies the 13th Amendment to the U.S. Constitution, followed by North Carolina, then Georgia; U.S. slaves were legally free within two weeks.",
-      "url": "https://en.wikipedia.org/wiki/Alabama",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Alabama.svg/330px-Flag_of_Alabama.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1904,
+      "text": "The Jovian moon Himalia is discovered by Charles Dillon Perrine at California's Lick Observatory.",
+      "url": "https://en.wikipedia.org/wiki/Moons_of_Jupiter",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jupiter_Family_of_Moons_by_Juno.png/330px-Jupiter_Family_of_Moons_by_Juno.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1950,
-      "text": "Korean War: The Battle of the Ch'ongch'on River ends with a decisive Chinese victory and UN forces are completely expelled from North Korea.",
-      "url": "https://en.wikipedia.org/wiki/Korean_War",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chosin.jpg/330px-Chosin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1967,
+      "text": "At Groote Schuur Hospital in Cape Town, South Africa, a transplant team headed by Christiaan Barnard carries out the first heart transplant on a human (53-year-old Louis Washkansky).",
+      "url": "https://en.wikipedia.org/wiki/Groote_Schuur_Hospital",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Groote_Schuur_Hospital%2C_Observatory%2C_Cape_Town%2C_Western_Cape._05.JPG/330px-Groote_Schuur_Hospital%2C_Observatory%2C_Cape_Town%2C_Western_Cape._05.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1980,
-      "text": "Salvadoran Civil War: Four American missionaries are raped and murdered by a death squad.",
-      "url": "https://en.wikipedia.org/wiki/Salvadoran_Civil_War",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Salvadoran_Civil_War_image_collage.jpg/330px-Salvadoran_Civil_War_image_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1995,
+      "text": "Cameroon Airlines Flight 3701 crashes on approach to Douala International Airport in Douala, Cameroon, killing 71 of the 76 people on board.",
+      "url": "https://en.wikipedia.org/wiki/Cameroon_Airlines_Flight_3701",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Boeing_737-2S2C-Adv%2C_Cameroon_Airlines_AN0758342.jpg/330px-Boeing_737-2S2C-Adv%2C_Cameroon_Airlines_AN0758342.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
