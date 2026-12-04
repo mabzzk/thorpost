@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "month": 12,
-  "day": 3,
+  "day": 4,
   "events": [
     {
-      "year": 1904,
-      "text": "The Jovian moon Himalia is discovered by Charles Dillon Perrine at California's Lick Observatory.",
-      "url": "https://en.wikipedia.org/wiki/Moons_of_Jupiter",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jupiter_Family_of_Moons_by_Juno.png/330px-Jupiter_Family_of_Moons_by_Juno.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1863,
+      "text": "American Civil War: Confederate General James Longstreet lifts his unsuccessful siege of Knoxville, Tennessee after failing to capture the city.",
+      "url": "https://en.wikipedia.org/wiki/James_Longstreet",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/James_Longstreet.jpg/330px-James_Longstreet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1967,
-      "text": "At Groote Schuur Hospital in Cape Town, South Africa, a transplant team headed by Christiaan Barnard carries out the first heart transplant on a human (53-year-old Louis Washkansky).",
-      "url": "https://en.wikipedia.org/wiki/Groote_Schuur_Hospital",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Groote_Schuur_Hospital%2C_Observatory%2C_Cape_Town%2C_Western_Cape._05.JPG/330px-Groote_Schuur_Hospital%2C_Observatory%2C_Cape_Town%2C_Western_Cape._05.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1943,
+      "text": "World War II: U.S. President Franklin D. Roosevelt closes down the Works Progress Administration, because of the high levels of wartime employment in the United States.",
+      "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/330px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1995,
-      "text": "Cameroon Airlines Flight 3701 crashes on approach to Douala International Airport in Douala, Cameroon, killing 71 of the 76 people on board.",
-      "url": "https://en.wikipedia.org/wiki/Cameroon_Airlines_Flight_3701",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Boeing_737-2S2C-Adv%2C_Cameroon_Airlines_AN0758342.jpg/330px-Boeing_737-2S2C-Adv%2C_Cameroon_Airlines_AN0758342.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1981,
+      "text": "South Africa grants independence to the Ciskei \"homeland\" (not recognized by any government outside South Africa).",
+      "url": "https://en.wikipedia.org/wiki/Ciskei",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Flag_of_Ciskei.svg/330px-Flag_of_Ciskei.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

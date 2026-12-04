@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "team": "Herrelandslaget",
   "matches": [
     {
@@ -10,8 +10,8 @@
       "competition": "UEFA Nations League",
       "venue": "",
       "odds": {
-        "home_pct": 31.7,
-        "away_pct": 41.4,
+        "home_pct": 31.8,
+        "away_pct": 41.2,
         "draw_pct": 27.0
       }
     }
