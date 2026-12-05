@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "month": 12,
-  "day": 4,
+  "day": 5,
   "events": [
     {
-      "year": 1863,
-      "text": "American Civil War: Confederate General James Longstreet lifts his unsuccessful siege of Knoxville, Tennessee after failing to capture the city.",
-      "url": "https://en.wikipedia.org/wiki/James_Longstreet",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/James_Longstreet.jpg/330px-James_Longstreet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1770,
+      "text": "29th Regiment of Foot privates Hugh Montgomery and Matthew Kilroy are found guilty for the manslaughter of Crispus Attucks and Samuel Gray respectively in the Boston Massacre.",
+      "url": "https://en.wikipedia.org/wiki/29th_(Worcestershire)_Regiment_of_Foot",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/09/29th_%28Worcestershire%29_Regiment_of_Foot_Crest.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "lang": "en"
     },
     {
-      "year": 1943,
-      "text": "World War II: U.S. President Franklin D. Roosevelt closes down the Works Progress Administration, because of the high levels of wartime employment in the United States.",
-      "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/330px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1936,
+      "text": "The Soviet Union adopts a new constitution and the Kirghiz Soviet Socialist Republic is established as a full Union Republic of the USSR.",
+      "url": "https://en.wikipedia.org/wiki/Soviet_Union",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/330px-Flag_of_the_Soviet_Union.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1981,
-      "text": "South Africa grants independence to the Ciskei \"homeland\" (not recognized by any government outside South Africa).",
-      "url": "https://en.wikipedia.org/wiki/Ciskei",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Flag_of_Ciskei.svg/330px-Flag_of_Ciskei.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1983,
+      "text": "Dissolution of the Military Junta in Argentina.",
+      "url": "https://en.wikipedia.org/wiki/National_Reorganization_Process",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Argentina_%281818%E2%80%931819%2C_1820%E2%80%931829%2C_1861%E2%80%932010%29.svg/330px-Flag_of_Argentina_%281818%E2%80%931819%2C_1820%E2%80%931829%2C_1861%E2%80%932010%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
