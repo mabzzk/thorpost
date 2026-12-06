@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "month": 12,
-  "day": 5,
+  "day": 6,
   "events": [
     {
-      "year": 1770,
-      "text": "29th Regiment of Foot privates Hugh Montgomery and Matthew Kilroy are found guilty for the manslaughter of Crispus Attucks and Samuel Gray respectively in the Boston Massacre.",
-      "url": "https://en.wikipedia.org/wiki/29th_(Worcestershire)_Regiment_of_Foot",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/09/29th_%28Worcestershire%29_Regiment_of_Foot_Crest.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "year": 1884,
+      "text": "The Washington Monument in Washington, D.C., is completed.",
+      "url": "https://en.wikipedia.org/wiki/Washington_Monument",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Washington_Monument_2022.jpg/330px-Washington_Monument_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1936,
-      "text": "The Soviet Union adopts a new constitution and the Kirghiz Soviet Socialist Republic is established as a full Union Republic of the USSR.",
-      "url": "https://en.wikipedia.org/wiki/Soviet_Union",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/330px-Flag_of_the_Soviet_Union.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1933,
+      "text": "In United States v. One Book Called Ulysses Judge John M. Woolsey rules that James Joyce's novel Ulysses is not obscene despite coarse language and sexual content, a leading decision affirming free expression.",
+      "url": "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses",
+      "thumbnail": "",
       "lang": "en"
     },
     {
-      "year": 1983,
-      "text": "Dissolution of the Military Junta in Argentina.",
-      "url": "https://en.wikipedia.org/wiki/National_Reorganization_Process",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Argentina_%281818%E2%80%931819%2C_1820%E2%80%931829%2C_1861%E2%80%932010%29.svg/330px-Flag_of_Argentina_%281818%E2%80%931819%2C_1820%E2%80%931829%2C_1861%E2%80%932010%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1982,
+      "text": "The Troubles: The Irish National Liberation Army bombs a pub frequented by British soldiers in Ballykelly, Northern Ireland, killing  eleven soldiers and six civilians.",
+      "url": "https://en.wikipedia.org/wiki/Irish_National_Liberation_Army",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/INLALogo123.png/330px-INLALogo123.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
