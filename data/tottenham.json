@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "season": "2026-2027",
   "badge_url": "",
   "recent_results": [
+    {
+      "date": "2026-12-06",
+      "home": "Tottenham Hotspur FC",
+      "away": "Arsenal FC",
+      "home_score": 1,
+      "away_score": 1,
+      "competition": "Premier League",
+      "result": "D"
+    },
     {
       "date": "2026-12-03",
       "home": "Tottenham Hotspur FC",
@@ -38,22 +47,13 @@
       "away_score": 0,
       "competition": "Premier League",
       "result": "L"
-    },
-    {
-      "date": "2026-10-31",
-      "home": "Tottenham Hotspur FC",
-      "away": "Crystal Palace FC",
-      "home_score": 2,
-      "away_score": 0,
-      "competition": "Premier League",
-      "result": "W"
     }
   ],
   "next_match": {
-    "date": "2026-12-06",
-    "time": "16:30",
-    "home": "Tottenham Hotspur FC",
-    "away": "Arsenal FC",
+    "date": "2026-12-14",
+    "time": "20:00",
+    "home": "Hull City AFC",
+    "away": "Tottenham Hotspur FC",
     "competition": "Premier League",
     "venue": ""
   },
@@ -61,12 +61,12 @@
     {
       "pos": 1,
       "team": "Arsenal FC",
-      "played": 13,
+      "played": 14,
       "won": 9,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 1,
       "gd": 10,
-      "points": 30,
+      "points": 31,
       "is_spurs": false
     },
     {
@@ -160,27 +160,16 @@
     {
       "pos": 10,
       "team": "Tottenham Hotspur FC",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 4,
       "gd": 3,
-      "points": 19,
+      "points": 20,
       "is_spurs": true
     },
     {
       "pos": 11,
-      "team": "Newcastle United FC",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "gd": -1,
-      "points": 19,
-      "is_spurs": false
-    },
-    {
-      "pos": 12,
       "team": "Aston Villa FC",
       "played": 14,
       "won": 4,
@@ -191,14 +180,25 @@
       "is_spurs": false
     },
     {
+      "pos": 12,
+      "team": "Newcastle United FC",
+      "played": 14,
+      "won": 5,
+      "drawn": 4,
+      "lost": 5,
+      "gd": -2,
+      "points": 19,
+      "is_spurs": false
+    },
+    {
       "pos": 13,
       "team": "Everton FC",
-      "played": 13,
+      "played": 14,
       "won": 4,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 4,
       "gd": -3,
-      "points": 17,
+      "points": 18,
       "is_spurs": false
     },
     {
@@ -226,12 +226,12 @@
     {
       "pos": 16,
       "team": "Fulham FC",
-      "played": 13,
+      "played": 14,
       "won": 2,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
       "gd": -3,
-      "points": 12,
+      "points": 13,
       "is_spurs": false
     },
     {
@@ -247,6 +247,17 @@
     },
     {
       "pos": 18,
+      "team": "Sunderland AFC",
+      "played": 14,
+      "won": 3,
+      "drawn": 3,
+      "lost": 8,
+      "gd": -11,
+      "points": 12,
+      "is_spurs": false
+    },
+    {
+      "pos": 19,
       "team": "Manchester United FC",
       "played": 14,
       "won": 2,
@@ -254,17 +265,6 @@
       "lost": 7,
       "gd": -12,
       "points": 11,
-      "is_spurs": false
-    },
-    {
-      "pos": 19,
-      "team": "Sunderland AFC",
-      "played": 13,
-      "won": 2,
-      "drawn": 3,
-      "lost": 8,
-      "gd": -12,
-      "points": 9,
       "is_spurs": false
     },
     {

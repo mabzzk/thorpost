@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -9,35 +9,75 @@
       "category": "Larvik"
     },
     {
-      "title": "Jilek satte verdensrekord på 10.000 meter",
-      "summary": "20 år gamle Metodej Jilek har vært i kjempeform denne sesongen og leverte sterke 12.23,47 på 10.000 meter i nederlandske Heerenveen lørdag, i den tredje verdenscuprunden i hurtigløp på skøyter.\nDet er drøyt to sekunder b",
-      "url": "https://www.nrk.no/sport/jilek-satte-verdensrekord-pa-10.000-meter-1.18093631",
-      "image": "https://gfx.nrk.no/jKvN5H7I1Jj3NdvBNqjdYQcUayVrCEQxK-1g2Nj9QF2g.jpg",
+      "title": "Solberg-assist da Ducks kjempet seg til seier",
+      "summary": "Med tre mål i siste periode klarte Anaheim Ducks å snu kampen til 4-3 mot Winnipeg Jets i NHL søndag. Stian Solberg hadde målgivende pasning til Ducks' første mål.\nRyan Poehling sto for 1-1-målet omtrent midtveis i først",
+      "url": "https://www.nrk.no/sport/solberg-assist-da-ducks-kjempet-seg-til-seier-1.18094075",
+      "image": "https://gfx.nrk.no/NHCSiFkU3C3Tf4d8Lz8ljQtUBafq_nUFiQWTsPo5HiVA.jpg",
       "category": "Friidrett"
     },
     {
-      "title": "Haaland-tangerte Rooney-rekord i nedtur",
-      "summary": "Erling Braut Haaland scoret da Manchester City spilte 1–1 borte mot Brentford lørdag kveld.\nDet betyr at det endte likt i Norge-duellen mellom Haaland og Kristoffer Ajer.\n– Du vet at du møter verdens beste spiss og du ve",
-      "url": "https://www.nrk.no/sport/haaland-tangerte-rooney-rekord-i-nedtur-1.18093724",
-      "image": "https://gfx.nrk.no/etUYZQuaCWLyhRanCRKVPwR6UhgNRRpZhhv_fyTpJ8Kg.jpg",
+      "title": "Norsk pallbom i Beaver Creek – Odermatt vant storslalåmrennet",
+      "summary": "Henrik Kristoffersen og Atle Lie McGrath lå begge an til å kjempe om pallplass i verdenscuprennet i storslalåm i Beaver Creek, men gjorde kostbare feil i finaleomgangen.\nKristoffersen og McGrath endte på delt niendeplass",
+      "url": "https://www.nrk.no/sport/norsk-pallbom-i-beaver-creek-_-odermatt-vant-storslalamrennet-1.18094045",
+      "image": "https://gfx.nrk.no/zIxVfNRrzVn2u612oDSeEgp4aM4EwSa-nXWKAHwqikHA.jpg",
       "category": "Sport"
     },
     {
-      "title": "Peker på problem for Johaug: – Det løpet er kjørt",
-      "summary": "",
-      "url": "https://www.nrk.no/artikkel/peker-pa-problem-for-johaug-det-lopet-er-kjort-1535022",
-      "image": "https://gfx.nrk.no/T7bT052AnSswCyhZ50cvoQS7yCnmC-x_b4HVPHbC73sQ.jpg",
+      "title": "Hisset seg opp på sidelinjen: – Han er forbanna",
+      "summary": "Norge knuste Sveits, men det var ikke alt trenerteamet var fornøyd med i løpet av kampen.",
+      "url": "https://www.nrk.no/sport/handball-em_-mats-olsson-refset-spillerne-tross-ledelse-mot-sveits_-_-slurver-for-mye-1.18094033",
+      "image": "https://gfx.nrk.no/GphdLmoTshTDuRaPemrShwez_unrMJj_Vu1K5yhENV2A.jpg",
       "category": "Sport"
     },
     {
-      "title": "Vålerenga vant rivaloppgjøret – slo Stavanger Oilers",
-      "summary": "Serieleder Vålerenga var sterkest i duellen mot Stavanger Oilers og vartet opp med 3-1-seier på borteis.\nVIF-veteranen Ken-André Olimb sendte Oslo-laget i føringen allerede etter 10 minutter, før Christian Torrissen og J",
-      "url": "https://www.nrk.no/sport/valerenga-vant-rivaloppgjoret-_-slo-stavanger-oilers-1.18093733",
-      "image": "https://gfx.nrk.no/a2GMdlPSyv8ucWQXuLV8Wgn-ZnvBuIIUco6TsKUDvNCQ.jpg",
+      "title": "Drama for HamKam og Sandefjord – nervepirrende serieavslutning venter",
+      "summary": "Sandefjord snøt HamKam for seieren med en sen utligning til 3-3 i Eliteserien. Dermed har begge lagene mye å spille om i siste serierunde.\nSandefjord står med 31 poeng på 13.-plass og har ett poeng mer enn Kristiansund p",
+      "url": "https://www.nrk.no/sport/drama-for-hamkam-og-sandefjord-_-nervepirrende-serieavslutning-venter-1.18094024",
+      "image": "https://gfx.nrk.no/fh2c5yOSUBvxJd0keK6_8A68w7rxS74qJCjBbG9TDHRg.jpg",
       "category": "Sport"
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Jilek satte verdensrekord på 10.000 meter",
+          "summary": "20 år gamle Metodej Jilek har vært i kjempeform denne sesongen og leverte sterke 12.23,47 på 10.000 meter i nederlandske Heerenveen lørdag, i den tredje verdenscuprunden i hurtigløp på skøyter.\nDet er drøyt to sekunder b",
+          "url": "https://www.nrk.no/sport/jilek-satte-verdensrekord-pa-10.000-meter-1.18093631",
+          "image": "https://gfx.nrk.no/jKvN5H7I1Jj3NdvBNqjdYQcUayVrCEQxK-1g2Nj9QF2g.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Haaland-tangerte Rooney-rekord i nedtur",
+          "summary": "Erling Braut Haaland scoret da Manchester City spilte 1–1 borte mot Brentford lørdag kveld.\nDet betyr at det endte likt i Norge-duellen mellom Haaland og Kristoffer Ajer.\n– Du vet at du møter verdens beste spiss og du ve",
+          "url": "https://www.nrk.no/sport/haaland-tangerte-rooney-rekord-i-nedtur-1.18093724",
+          "image": "https://gfx.nrk.no/etUYZQuaCWLyhRanCRKVPwR6UhgNRRpZhhv_fyTpJ8Kg.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Peker på problem for Johaug: – Det løpet er kjørt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/peker-pa-problem-for-johaug-det-lopet-er-kjort-1535022",
+          "image": "https://gfx.nrk.no/T7bT052AnSswCyhZ50cvoQS7yCnmC-x_b4HVPHbC73sQ.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Vålerenga vant rivaloppgjøret – slo Stavanger Oilers",
+          "summary": "Serieleder Vålerenga var sterkest i duellen mot Stavanger Oilers og vartet opp med 3-1-seier på borteis.\nVIF-veteranen Ken-André Olimb sendte Oslo-laget i føringen allerede etter 10 minutter, før Christian Torrissen og J",
+          "url": "https://www.nrk.no/sport/valerenga-vant-rivaloppgjoret-_-slo-stavanger-oilers-1.18093733",
+          "image": "https://gfx.nrk.no/a2GMdlPSyv8ucWQXuLV8Wgn-ZnvBuIIUco6TsKUDvNCQ.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "stories": [
@@ -1194,46 +1234,6 @@
           "summary": "To av Infantino sine største kritikarar har slått seg saman. Nå sender dei ei utfordring til Noregs Fotballforbund og norske supporterar.",
           "url": "https://www.nrk.no/sport/fairsquare-vil-felle-gianni-infantino-_-ber-om-hjelp-fra-lise-klaveness-1.18072479",
           "image": "https://gfx.nrk.no/WL3DVuIpV-MBKGZgMB6RNgs-uLY8kg1mAmySWmFrfgQA.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "stories": [
-        {
-          "title": "Felishia (19) ber politikarane høyre på dei unge: – Føler utsegnene våre ikkje blir lesne",
-          "summary": "Lova krev at alle kommunar og fylke skal ha eit ungdomsråd, men ny forsking viser at innspela deira sjeldan blir lytta til.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/ungdomsrad-far-sjeldan-gjennomslag-i-politiske-saker-_-foler-seg-likevel-hoyrde-1.18042045",
-          "image": "https://gfx.nrk.no/YyxE5N5fPJm-pr3fxR7RCQGopr4Fjn5bRFfDOZdjNCxw.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Lightning vant uten Lilleberg – tap for Brandsegg-Nygaards Red Wings",
-          "summary": "Emil Lilleberg var ikke med da Tampa Bay Lightning tok sin åttende hjemmeseier på rad med 4–1 over Chicago Blackhawks. Michael Brandsegg-Nygaards Detroit Red Wings tapte knepent for Vegas Golden Knights.\nBrandsegg-Nygaar",
-          "url": "https://www.nrk.no/sport/lightning-vant-uten-lilleberg-_-tap-for-brandsegg-nygaards-red-wings-1.18075311",
-          "image": "https://gfx.nrk.no/n0sQ-U50C_D-GnUqw1OqrQh5i4XPf-SbjSq0EQhqW-8w.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Horneland gir banen stryk: – Står og rister",
-          "summary": "Brann-spillerne våknet til liv etter en tafatt første omgang.\nKristall Máni Ingason serverte et lekkert innlegg, og Ulrik Mathisen stanget ballen i mål – til stor jubel for de rundt 500 tilreisende Brann-supporterne.\n– D",
-          "url": "https://www.nrk.no/sport/horneland-gir-banen-stryk_-_-star-og-rister-1.18075231",
-          "image": "https://gfx.nrk.no/QMa3gzM48BS-Cf-nByipvQzGcJ9VryFOg6X0tb8qLmIw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Ruud-showet i Paris fortsetter til kvartfinale – blir topp 20 igjen",
-          "summary": "Tennisstjernen Casper Ruud er klar for kvartfinale i Masters-turneringen i Paris og klatrer inn blant topp 20 på verdensrankingen.\nOppgjøret endte med sifrene 6-3, 6–3 for Ruud i sitt første møte med 36-åringen Jan-Lenna",
-          "url": "https://www.nrk.no/sport/ruud-showet-i-paris-fortsetter-til-kvartfinale-_-blir-topp-20-igjen-1.18075080",
-          "image": "https://gfx.nrk.no/AwcO-HXvKYAOLjXKwO_piwjs0oHVcw4xDKl74igv0HRw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Feilene florerte for Lillestrøm: – Må luke bort",
-          "summary": "Lillestrøm jaktet sin første seier i Europaligaen. Det endte med bakrus mot Viktoria Plzen etter en fæl 1. omgang.",
-          "url": "https://www.nrk.no/sport/lillestrom-tapte-i-europaligaen-1.18075125",
-          "image": "https://gfx.nrk.no/VjYarBHfAKdxY8WBJScjnAW2XTf7CZygh6eRHJYSfbcg.jpg",
           "category": "Sport"
         }
       ]
