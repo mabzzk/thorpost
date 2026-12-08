@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "today": {
-    "date": "2026-12-07",
-    "symbol": "clearsky_day",
-    "temp_max": 4.3,
-    "temp_min": 0.8,
-    "wind_speed": 3.0,
+    "date": "2026-12-08",
+    "symbol": "fair_day",
+    "temp_max": 3.0,
+    "temp_min": -1.2,
+    "wind_speed": 2.0,
     "precipitation": 0.0
   },
   "tomorrow": {
-    "date": "2026-12-08",
-    "symbol": "partlycloudy_day",
-    "temp_max": 2.7,
-    "temp_min": -1.2,
-    "wind_speed": 2.3,
-    "precipitation": 0.0
+    "date": "2026-12-09",
+    "symbol": "lightrain",
+    "temp_max": 3.0,
+    "temp_min": 0.7,
+    "wind_speed": 1.8,
+    "precipitation": 7.1
   },
   "water": {
-    "ocean": 3.9
+    "ocean": 4.3
   },
   "sun": {
-    "sunrise": "08:57",
-    "sunset": "15:24"
+    "sunrise": "08:59",
+    "sunset": "15:23"
   },
-  "remark": "Klarvær men frisk luft – husk et ekstra lag, Thor.",
-  "thought": "En god latter er solskinn i et hus. – William Makepeace Thackeray",
+  "remark": "Litt av hvert fra himmelen i dag, men ingenting å klage over!",
+  "thought": "Det er ikke vinden som bestemmer retningen, men seilet.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-07"
+  "pollen_updated": "2026-12-08"
 }

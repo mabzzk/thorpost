@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "month": 12,
-  "day": 7,
+  "day": 8,
   "events": [
     {
-      "year": 1904,
-      "text": "Comparative fuel trials begin between warships HMS Spiteful and HMS Peterel: Spiteful was the first warship powered solely by fuel oil, and the trials led to the obsolescence of coal in ships of the Royal Navy.",
-      "url": "https://en.wikipedia.org/wiki/Warship",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Het_Kanonschot_-_Canon_fired_%28Willem_van_de_Velde_II%2C_1707%29.jpg/330px-Het_Kanonschot_-_Canon_fired_%28Willem_van_de_Velde_II%2C_1707%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1912,
+      "text": "Leaders of the German Empire hold an Imperial War Council to discuss the possibility that war might break out.",
+      "url": "https://en.wikipedia.org/wiki/German_Empire",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/330px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1963,
-      "text": "Instant replay makes its debut during the Army-Navy football game in Philadelphia, Pennsylvania, United States.",
-      "url": "https://en.wikipedia.org/wiki/Instant_replay",
+      "year": 1966,
+      "text": "The Greek ship SS Heraklion sinks in a storm in the Aegean Sea, killing over 200.",
+      "url": "https://en.wikipedia.org/wiki/SS_Heraklion",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/10/SS_Heraklion.jpg/330px-SS_Heraklion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lang": "en"
+    },
+    {
+      "year": 1998,
+      "text": "Eighty-one people are killed by armed groups in Algeria.",
+      "url": "https://en.wikipedia.org/wiki/Tadjena_massacre",
       "thumbnail": "",
-      "lang": "en"
-    },
-    {
-      "year": 1995,
-      "text": "The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
-      "url": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Artwork_Galileo-Io-Jupiter.JPG/330px-Artwork_Galileo-Io-Jupiter.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
