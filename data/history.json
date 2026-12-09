@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "month": 12,
-  "day": 8,
+  "day": 9,
   "events": [
     {
-      "year": 1912,
-      "text": "Leaders of the German Empire hold an Imperial War Council to discuss the possibility that war might break out.",
-      "url": "https://en.wikipedia.org/wiki/German_Empire",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/330px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1872,
+      "text": "In Louisiana, P. B. S. Pinchback becomes the first African American governor of a U.S. state following the impeachment of Henry C. Warmoth.",
+      "url": "https://en.wikipedia.org/wiki/Louisiana",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Flag_of_Louisiana.svg/330px-Flag_of_Louisiana.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1966,
-      "text": "The Greek ship SS Heraklion sinks in a storm in the Aegean Sea, killing over 200.",
-      "url": "https://en.wikipedia.org/wiki/SS_Heraklion",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/10/SS_Heraklion.jpg/330px-SS_Heraklion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1946,
+      "text": "The subsequent Nuremberg trials begin with the Doctors' Trial, prosecuting physicians and officers alleged to be involved in Nazi human experimentation and mass murder under the guise of euthanasia.",
+      "url": "https://en.wikipedia.org/wiki/Subsequent_Nuremberg_trials",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Judges_of_the_Nuremberg_Military_Tribunals.jpg/330px-Judges_of_the_Nuremberg_Military_Tribunals.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1998,
-      "text": "Eighty-one people are killed by armed groups in Algeria.",
-      "url": "https://en.wikipedia.org/wiki/Tadjena_massacre",
-      "thumbnail": "",
+      "year": 1979,
+      "text": "The eradication of the smallpox virus is certified, making smallpox the first of only two diseases that have been driven to extinction (with rinderpest in 2011 being the other).",
+      "url": "https://en.wikipedia.org/wiki/Smallpox",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Child_with_Smallpox_Bangladesh.jpg/330px-Child_with_Smallpox_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

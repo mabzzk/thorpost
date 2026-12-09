@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -9,35 +9,75 @@
       "category": "Larvik"
     },
     {
-      "title": "Feyenoords toppscorer ute mot Viking",
-      "summary": "Feyenoords toppscorer Anis Hadj Moussa pådro seg en skade i helgen som gjør at han går glipp av kampen i Champions League mot Viking.\nDet fortalte Feyenoord-trener Giovanni van Bronckhorst på lagets pressekonferanse mand",
-      "url": "https://www.nrk.no/sport/feyenoords-toppscorer-ute-mot-viking-1.18094458",
-      "image": "https://gfx.nrk.no/n_WxaSHswnp0MXplPmieOgiGhuSFWDHcpHoGylfVOwAA.jpg",
+      "title": "VG: Jakob Ingebrigtsen skiller lag med stjernemanager",
+      "summary": "Friidrettsutøver Jakob Ingebrigtsen skiller lag med hans mangeårige stjernemanager Daniel Wessfeldt. Det melder VG.\n– Vi har hatt ti fine år med Jakob siden han var 16 år. Det har vært fantastisk. Jeg har fått være med p",
+      "url": "https://www.nrk.no/sport/vg_-jakob-ingebrigtsen-skiller-lag-med-stjernemanager-1.18094721",
+      "image": "https://gfx.nrk.no/FtJbiPPbKC34-F6UShzqBAp-PmnSMT9Mkwof5BM11EuQ.jpg",
       "category": "Friidrett"
     },
     {
-      "title": "God tur til Sveits, Ståle",
-      "summary": "Ikke mange virker å bry seg om hvor russiske eller belarusiske idrettsutøvere konkurrerer. Helt til det angår Norges mannlige fotballhelter.",
-      "url": "https://www.nrk.no/sport/god-tur-til-sveits_-stale-1.18093021",
-      "image": "https://gfx.nrk.no/OrqW04YfvRziPDhh0SqAHgNyQx-lSYLJvWyMx9ZvEqSQ.jpg",
+      "title": "Solberg og Ducks fikk bank på bortebane mot Senators",
+      "summary": "Stian Solberg fikk mest tid på isen av alle spillerne da hans Anaheim Ducks møtte topplaget Ottawa Senators på bortebane i NHL tirsdag, men fikk ingen målpoeng.\nHjemmelaget vant hele 6–1.\nDen norske 20-åringen har hatt p",
+      "url": "https://www.nrk.no/sport/solberg-og-ducks-fikk-bank-pa-bortebane-mot-senators-1.18095010",
+      "image": "https://gfx.nrk.no/mWBMBau-XWrU7PEX25cLkwQn-53rlchdIsPl4BHPXnqw.jpg",
       "category": "Sport"
     },
     {
-      "title": "Slik spilles FA-cupens tredje runde: Tøff trekning for Manchester United",
-      "summary": "Det blir et skikkelig storoppgjør allerede i tredje runde av FA-cupen. Chelsea tar imot Manchester United på Stamford Bridge.\nManchester City unngikk Premier League-motstand. Erling Braut Haalands lag møter for andre år ",
-      "url": "https://www.nrk.no/sport/slik-spilles-fa-cupens-tredje-runde_-toff-trekning-for-manchester-united-1.18094487",
-      "image": "https://gfx.nrk.no/IjmQDd9b6KnDnchMWrCpFgNon8RASrjunsS_w7oU_FYg.jpg",
+      "title": "Toppadvokat med knusende City-spådom: – Så godt som umulig",
+      "summary": "Manchester City kan ikke regne med å få omgjort dommen som truer klubbens Premier League-eksistens.\nDet sier den britiske toppadvokaten Michael Ashcroft til bransjemagasinet The Lawyer.\n– Anklagene ble tatt til følge for",
+      "url": "https://www.nrk.no/sport/toppadvokat-med-knusende-city-spadom_-_-sa-godt-som-umulig-1.18095012",
+      "image": "https://gfx.nrk.no/Jkvtw88G_SqzaQIQmjAy0QeW4m2cpCQ4dA7ahFnccGiQ.jpg",
       "category": "Sport"
     },
     {
-      "title": "Nye de­tal­jer om City-dommen: – Selv­føl­ge­lig kan vi gjø­re som vi vil",
-      "summary": "",
-      "url": "https://www.nrk.no/artikkel/nye-detaljer-om-city-dommen-selvfolgelig-kan-vi-gjore-som-vi-vil-1532694",
-      "image": "https://gfx.nrk.no/2O7tBVUqFhnzHfTvzoDRPw6TkD7EkvvQgLMCi3nRyS5w.jpg",
+      "title": "Nusa uten scoring på Old Trafford",
+      "summary": "Brennhete Antonio Nusa klarte aldri å dominere da RB Leipzig var på besøk hos Manchester United.\nVertene ledet 1-0 ved pause. Mason Mount sendte Old Trafford til himmels etter en flott kontring. Cunha fant Bruno Fernande",
+      "url": "https://www.nrk.no/sport/nusa-uten-scoring-pa-old-trafford-1.18094979",
+      "image": "https://gfx.nrk.no/_CBDdq3O4rR7IMJKIdC5iAlowX9lzpDFcohwlaEybYrg.jpg",
       "category": "Sport"
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-08",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Feyenoords toppscorer ute mot Viking",
+          "summary": "Feyenoords toppscorer Anis Hadj Moussa pådro seg en skade i helgen som gjør at han går glipp av kampen i Champions League mot Viking.\nDet fortalte Feyenoord-trener Giovanni van Bronckhorst på lagets pressekonferanse mand",
+          "url": "https://www.nrk.no/sport/feyenoords-toppscorer-ute-mot-viking-1.18094458",
+          "image": "https://gfx.nrk.no/n_WxaSHswnp0MXplPmieOgiGhuSFWDHcpHoGylfVOwAA.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "God tur til Sveits, Ståle",
+          "summary": "Ikke mange virker å bry seg om hvor russiske eller belarusiske idrettsutøvere konkurrerer. Helt til det angår Norges mannlige fotballhelter.",
+          "url": "https://www.nrk.no/sport/god-tur-til-sveits_-stale-1.18093021",
+          "image": "https://gfx.nrk.no/OrqW04YfvRziPDhh0SqAHgNyQx-lSYLJvWyMx9ZvEqSQ.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Slik spilles FA-cupens tredje runde: Tøff trekning for Manchester United",
+          "summary": "Det blir et skikkelig storoppgjør allerede i tredje runde av FA-cupen. Chelsea tar imot Manchester United på Stamford Bridge.\nManchester City unngikk Premier League-motstand. Erling Braut Haalands lag møter for andre år ",
+          "url": "https://www.nrk.no/sport/slik-spilles-fa-cupens-tredje-runde_-toff-trekning-for-manchester-united-1.18094487",
+          "image": "https://gfx.nrk.no/IjmQDd9b6KnDnchMWrCpFgNon8RASrjunsS_w7oU_FYg.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Nye de­tal­jer om City-dommen: – Selv­føl­ge­lig kan vi gjø­re som vi vil",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/nye-detaljer-om-city-dommen-selvfolgelig-kan-vi-gjore-som-vi-vil-1532694",
+          "image": "https://gfx.nrk.no/2O7tBVUqFhnzHfTvzoDRPw6TkD7EkvvQgLMCi3nRyS5w.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "stories": [
@@ -1194,46 +1234,6 @@
           "summary": "Det bekrefter Fotballandslaget på X.\n«Fredrik Aursnes må melde forfall til kommende landslagssamling på grunn av lyskestrekk», skriver de.\nInn i troppen kommer Hugo Vetlesen.\nNorge møter Wales og Danmark i Nasjonsligaen ",
           "url": "https://www.nrk.no/sport/aursnes-melder-forfall-til-landslagssamlingen-1.18077038",
           "image": "https://gfx.nrk.no/6IW479TPVIrqXyKs1JzW6AWuC5odINlk-CF4kV5wtmIw.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "stories": [
-        {
-          "title": "Frykter konsekvensene av Gjerpen-konkurs: – Skikkelig krise",
-          "summary": "Trener Pål Oldrup Jensen forstår at Gjerpen-styret forbereder oppbud, men tror håndballen i Telemark kan bli skadelidende.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/eliteserieklubben-gjerpen-handball-forbereder-oppbud-1.18075357",
-          "image": "https://gfx.nrk.no/ce80_UkeBdio8ODuHrkD9Q_y9dswZi7FLj2mWPfBPWAw.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Rødt kort og høy temperatur da Real Madrid sikret komfortabel borteseier",
-          "summary": "Kylian Mbappé scoret i sin sjuende strake kamp da Real Madrid sikret en overbevisende 3–0 seier borte mot Valencia lørdag kveld.\nGjestene koblet et solid jerngrep om La Liga-oppgjøret litt over midtveis i den første omga",
-          "url": "https://www.nrk.no/sport/rodt-kort-og-hoy-temperatur-da-real-madrid-sikret-komfortabel-borteseier-1.18076620",
-          "image": "https://gfx.nrk.no/1_cV6PsQ4_1AfijPxS6N6Qpm6JKQPsdtdGVW-yuAJS2g.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Svensson-show senket Start: sørlendingene skimter stupet",
-          "summary": "Jonas Svensson sto for både målgivende og scoring da medaljejagende Rosenborg feide over tabelljumboen Start.\nVertene hadde kontroll på spillet i åpningsminuttene på Lerkendal, men slet med å få hull på byllen.\nForløsnin",
-          "url": "https://www.nrk.no/sport/svensson-show-senket-start_-sorlendingene-skimter-stupet--1.18076591",
-          "image": "https://gfx.nrk.no/ewhqA--vB-9AVRMUaE_7NwClezPYAtejqpJ4a5ZVw8lw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Norris starter først i Brasil – massivt regnvær preget Formel 1-kvalifiseringen",
-          "summary": "McLaren-føreren Lando Norris var raskest i Formel 1-kvalifiseringen og starter fra pole position i São Paulo Grand Prix.\nEt voldsomt styrtregn førte til at den første kvalifiseringsrunden ble avbrutt i over én time. Da f",
-          "url": "https://www.nrk.no/sport/norris-starter-forst-i-brasil-_-massivt-regnvaer-preget-formel-1-kvalifiseringen-1.18076600",
-          "image": "https://gfx.nrk.no/k7NON5uMw2BrmH_cGQkmEw1zcSFhBKKbe_RPJq-nf_Yg.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Haaland-sjef i villrede: – Har aldri skjedd før",
-          "summary": "Erling Braut Haalands sjef har mye å finne ut av etter å ha sett laget sitt slite mot Nottingham Forest.",
-          "url": "https://www.nrk.no/sport/premier-league_-kjempesmell-for-erling-braut-haaland-og-manchester-city-mot-nottingham-forest-1.18076577",
-          "image": "https://gfx.nrk.no/OEGXmRxMV3uKmAtpEEbaJgifXhdsPOgOqInKRso6_fsQ.jpg",
           "category": "Sport"
         }
       ]
