@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "month": 12,
-  "day": 10,
+  "day": 11,
   "events": [
     {
-      "year": 1861,
-      "text": "Forces led by Nguyễn Trung Trực, an anti-colonial guerrilla leader in southern Vietnam, sink the French lorcha L'Esperance.",
-      "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Trung_Tr%E1%BB%B1c",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Nguyen_Trung_Truc_portrait.jpg/330px-Nguyen_Trung_Truc_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1862,
+      "text": "American Civil War: The Battle of Fredericksburg begins as the Army of the Potomac under Union General Ambrose Burnside crosses the Rappahannock River to clash with the Army of Northern Virginia led by Confederate General Robert E. Lee in Fredericksburg, Virginia.",
+      "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1942,
-      "text": "World War II: Government of Poland in exile send Raczyński's Note (the first official report on the Holocaust) to 26 governments who signed the Declaration by United Nations.",
-      "url": "https://en.wikipedia.org/wiki/Polish_government-in-exile",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Poland_%281928%E2%80%931980%29.svg/330px-Flag_of_Poland_%281928%E2%80%931980%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1941,
+      "text": "World War II: The Imperial Japanese Navy suffers its first loss of surface vessels during the Battle of Wake Island.",
+      "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg/330px-Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1991,
-      "text": "The Kazakh Soviet Socialist Republic is renamed into the Republic of Kazakhstan.",
-      "url": "https://en.wikipedia.org/wiki/Kazakh_Soviet_Socialist_Republic",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_the_Kazakh_Soviet_Socialist_Republic_%281953%E2%80%931991%29%3B_Flag_of_Kazakhstan_%281991%E2%80%931992%29.svg/330px-Flag_of_the_Kazakh_Soviet_Socialist_Republic_%281953%E2%80%931991%29%3B_Flag_of_Kazakhstan_%281991%E2%80%931992%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1994,
+      "text": "First Chechen War: Russian president Boris Yeltsin orders Russian troops into Chechnya.",
+      "url": "https://en.wikipedia.org/wiki/First_Chechen_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Evstafiev-helicopter-shot-down.jpg/330px-Evstafiev-helicopter-shot-down.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
