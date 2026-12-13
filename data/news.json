@@ -1,43 +1,55 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stories": [
     {
-      "title": "Maskert mann dømt for væpnet ran av bingo",
-      "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
-      "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
-      "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
-      "category": "Larvik"
-    },
-    {
-      "title": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
-      "summary": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
-      "url": "https://www.nrk.no/sport/klaebo-suveren-i-davos-_-norsk-komet-forbannet-etter-fall-1.18096166",
-      "image": "https://gfx.nrk.no/xxmjxIE2cl8x9Tiov6cPCQIXoNlpmHjUUjyQ8yMYOVqw.jpg",
-      "category": "Friidrett"
-    },
-    {
-      "title": "Patentstyret har avvist Ingebrigtsen-brødrenes innsigelse",
-      "summary": "Dermed opprettholder Gjert Ingebrigtsens selskap, Taga AS, registrering av varemerket «Ingebrigtsen-metoden».\nTV 2 omtalte saken først.\nBrødrene mente at de hadde en eldre innarbeidet rettighet til varemerket, og at Gjer",
-      "url": "https://www.nrk.no/sport/patentstyret-har-avvist-ingebrigtsen-brodrenes-innsigelse-1.18096237",
-      "image": "https://gfx.nrk.no/XzVBOy9K3Qp9HqB08-xiKQfK-jKwyZIKggMAtUaz8cVQ.jpg",
-      "category": "Sport"
-    },
-    {
-      "title": "Statsminister Burnham og City-toppene møttes 54 ganger",
-      "summary": "Storbritannias statsminister Andy Burnham møtte støtt og stadig sentrale figurer i Manchester City mens han var ordfører i byen.\nFredag la kontoret hans fram en oversikt over alle gangene de har møttes eller vært til ste",
-      "url": "https://www.nrk.no/sport/statsminister-burnham-og-city-toppene-mottes-54-ganger-1.18096152",
-      "image": "https://gfx.nrk.no/Zy5RpaqjGQ7mStLymEYCWgVk6nvo__mRk6ZFhwXVWUBg.jpg",
-      "category": "Sport"
-    },
-    {
-      "title": "Vickhoff Lie smilte etter comebacket: – Fantastisk at hun er på start",
-      "summary": "– Det er fantastisk at hun er på start. Det var en trygg og fin runde. Det er litt opp til de aller beste, men det å forvente, så lite skikjøring som hun har hatt, sa alpinlegenden Kjetil André Aamodt på TV 2s sending.\nK",
-      "url": "https://www.nrk.no/sport/vickhoff-lie-smilte-etter-comebacket_-_-fantastisk-at-hun-er-pa-start-1.18096213",
-      "image": "https://gfx.nrk.no/_C9cLe5cKvqYHWFClKW_Qw9YDDjX2VgYmxutNZvKHLdA.jpg",
+      "title": "Reistad-show senket Danmark: – Lysår foran alle",
+      "summary": "Norge er så godt som klare for EM-semifinalen etter et nytt Reistad-show. Hun skinner i EM.",
+      "url": "https://www.vg.no/sport/i/vkAvXl/reistad-show-senket-danmark-julestjernen?utm_medium=rss",
+      "image": "https://akamai.vgc.no/v2/images/0e04a659-d1f9-310a-9656-bc8cf8223387?format=auto&w=1000&s=30974f26074c949e3e70b7db5fbb9f82a5e06497",
       "category": "Sport"
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-12",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
+          "summary": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
+          "url": "https://www.nrk.no/sport/klaebo-suveren-i-davos-_-norsk-komet-forbannet-etter-fall-1.18096166",
+          "image": "https://gfx.nrk.no/xxmjxIE2cl8x9Tiov6cPCQIXoNlpmHjUUjyQ8yMYOVqw.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Patentstyret har avvist Ingebrigtsen-brødrenes innsigelse",
+          "summary": "Dermed opprettholder Gjert Ingebrigtsens selskap, Taga AS, registrering av varemerket «Ingebrigtsen-metoden».\nTV 2 omtalte saken først.\nBrødrene mente at de hadde en eldre innarbeidet rettighet til varemerket, og at Gjer",
+          "url": "https://www.nrk.no/sport/patentstyret-har-avvist-ingebrigtsen-brodrenes-innsigelse-1.18096237",
+          "image": "https://gfx.nrk.no/XzVBOy9K3Qp9HqB08-xiKQfK-jKwyZIKggMAtUaz8cVQ.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Statsminister Burnham og City-toppene møttes 54 ganger",
+          "summary": "Storbritannias statsminister Andy Burnham møtte støtt og stadig sentrale figurer i Manchester City mens han var ordfører i byen.\nFredag la kontoret hans fram en oversikt over alle gangene de har møttes eller vært til ste",
+          "url": "https://www.nrk.no/sport/statsminister-burnham-og-city-toppene-mottes-54-ganger-1.18096152",
+          "image": "https://gfx.nrk.no/Zy5RpaqjGQ7mStLymEYCWgVk6nvo__mRk6ZFhwXVWUBg.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Vickhoff Lie smilte etter comebacket: – Fantastisk at hun er på start",
+          "summary": "– Det er fantastisk at hun er på start. Det var en trygg og fin runde. Det er litt opp til de aller beste, men det å forvente, så lite skikjøring som hun har hatt, sa alpinlegenden Kjetil André Aamodt på TV 2s sending.\nK",
+          "url": "https://www.nrk.no/sport/vickhoff-lie-smilte-etter-comebacket_-_-fantastisk-at-hun-er-pa-start-1.18096213",
+          "image": "https://gfx.nrk.no/_C9cLe5cKvqYHWFClKW_Qw9YDDjX2VgYmxutNZvKHLdA.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "stories": [
@@ -1194,46 +1206,6 @@
           "summary": "Italia overtar ledelsen i gruppe A1 i nasjonsligaen etter at de vant 3–1 hjemme mot Frankrike.\nDet var franskmennene som tok ledelsen etter en brøler av Italia-målvakt Gianluigi Donnarumma.\nManchester City-målvakten send",
           "url": "https://www.nrk.no/sport/italiensk-jubel-tross-tabbe-fra-donnarumma-1.18080797",
           "image": "https://gfx.nrk.no/zJYm2CpULGGFeS4x4U1H7gh_d-K3f-1enSAg1t3THy_g.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "stories": [
-        {
-          "title": "Innleid lærer tjente 23 millioner på ulovlige avtaler – skolen får refs",
-          "summary": "Ulovlige avtaler og en inhabil rektor trekkes frem i en granskingsrapport ved en fagskole.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/innleid-laerer-tjente-23-millioner-pa-ulovlige-avtaler-_-fagskolen-far-refs-1.18067971",
-          "image": "https://gfx.nrk.no/eKNDWGnjWIX3Zk9Mcz_zzguMoZ0r5SlsCyrZjxkq_p-g.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Hevdar Ødegaard gav klar tromme-beskjed til kong Haakon",
-          "summary": "Daverande kronprins Haakon fekk «ordre» om å stå for tromminga da landslaget skulle ro på Slottsplassen i sommar, hevdar Jan Åge Fjørtoft i ferskt seminar.",
-          "url": "https://www.nrk.no/sport/hevdar-martin-odegaard-gav-klar-tromme-beskjed-til-kong-haakon-1.18077921",
-          "image": "https://gfx.nrk.no/tlzm2Y-_bfyP_l9ugO20NAMMhFf-m_g4FvKJpI9nj4pQ.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Casper Ruud slått ut av Stockholm Open – blir uten turneringsseier i år",
-          "summary": "Casper Ruud fikk knallhard motstand fra kvalifiseringsspiller Aleksander Sjevtsjenko og falt over første hinder i Stockholm Open, der han var tittelforsvarer.\nRuud har vunnet minst én ATP-turnering hvert år siden 2020, m",
-          "url": "https://www.nrk.no/sport/casper-ruud-slatt-ut-av-stockholm-open-_-blir-uten-turneringsseier-i-ar-1.18079811",
-          "image": "https://gfx.nrk.no/UCMBA1D8PoNkQ5_1xxtuSg769Spm9jJBBR-0LMlBkiAA.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Nordmenn sendte Rosenborg ut av Europacupen",
-          "summary": "Rosenborg brant noen utrolige sjanser da de tapte 0–2 borte mot Brøndby i Europacupen onsdag kveld.\nEtter at det endte 1–1 i det første oppgjøret i Trondheim, taper trønderne 1-3-sammenlagt og er med det ute av Europacup",
-          "url": "https://www.nrk.no/sport/nordmenn-sendte-rosenborg-ut-av-europacupen-1.18079795",
-          "image": "https://gfx.nrk.no/2hxRDPAfDdO1TO9KrHdmXQyx-sf5_pTLPknaWtOFeTJw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Bergen sjokkerte Kolstad – klar for NM-finale",
-          "summary": "Bergen sikret seg den første plassen i håndballfesten i Oslo Spektrum i romjula da Kolstad ble slått 34-31 på bortebane i NM-semifinalen for menn onsdag.\nØystein Mostad herjet for gjestene og scoret ni ganger, mens Jon O",
-          "url": "https://www.nrk.no/sport/bergen-sjokkerte-kolstad-_-klar-for-nm-finale-1.18079751",
-          "image": "https://gfx.nrk.no/Tvhelg35oOGgFGXWZ4kh7gO7_aHxa39AAcBMfAty5lpQ.jpg",
           "category": "Sport"
         }
       ]
