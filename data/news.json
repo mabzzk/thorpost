@@ -1,15 +1,55 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "stories": [
     {
-      "title": "Reistad-show senket Danmark: – Lysår foran alle",
-      "summary": "Norge er så godt som klare for EM-semifinalen etter et nytt Reistad-show. Hun skinner i EM.",
-      "url": "https://www.vg.no/sport/i/vkAvXl/reistad-show-senket-danmark-julestjernen?utm_medium=rss",
-      "image": "https://akamai.vgc.no/v2/images/0e04a659-d1f9-310a-9656-bc8cf8223387?format=auto&w=1000&s=30974f26074c949e3e70b7db5fbb9f82a5e06497",
+      "title": "Maskert mann dømt for væpnet ran av bingo",
+      "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+      "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+      "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+      "category": "Larvik"
+    },
+    {
+      "title": "Solbergs Anaheim med seier i Canada",
+      "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+      "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+      "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+      "category": "Friidrett"
+    },
+    {
+      "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+      "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag.\nKirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge.\n24-åringen vant med 89,93 poeng og h",
+      "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
+      "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
+      "category": "Sport"
+    },
+    {
+      "title": "Unggutt med marerittkamp for United: – Fryktelig å se på",
+      "summary": "Manchester United gikk på sitt åttende tap for sesongen mot Crystal Palace. Manchester United-spiller Ayden Heaven var en av spillerne som fikk krass kritikk.",
+      "url": "https://www.nrk.no/sport/unggutt-med-marerittkamp-for-united_-_-fryktelig-a-se-pa-1.18096595",
+      "image": "https://gfx.nrk.no/xsdyojemBAmmNGdjRkwszQ7Wsq5vpYzmZCQbxcm8Pz-Q.jpg",
+      "category": "Sport"
+    },
+    {
+      "title": "Tvilling­søsteren døde brått – da ble en gnist tent i Petter (23)",
+      "summary": "Da tvillingsøsteren falt om under en treningsøkt, snudde alt for Petter Saltvik. Nå dokumenterer han ferden mot drømmen om VM-gull i Hyrox for tusenvis av følgere.",
+      "url": "https://www.nrk.no/sport/tvillingsosteren-til-petter-saltvik-dode-bratt-_-da-ble-en-gnist-tent-i-petter-1.18078161",
+      "image": "https://gfx.nrk.no/aQiq5ekyGkO71UoZvSvd4gPUke1yjDA0nshijEBEbZnw.jpg",
       "category": "Sport"
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-13",
+      "stories": [
+        {
+          "title": "Reistad-show senket Danmark: – Lysår foran alle",
+          "summary": "Norge er så godt som klare for EM-semifinalen etter et nytt Reistad-show. Hun skinner i EM.",
+          "url": "https://www.vg.no/sport/i/vkAvXl/reistad-show-senket-danmark-julestjernen?utm_medium=rss",
+          "image": "https://akamai.vgc.no/v2/images/0e04a659-d1f9-310a-9656-bc8cf8223387?format=auto&w=1000&s=30974f26074c949e3e70b7db5fbb9f82a5e06497",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Andorra-keeper Jesus Owono har fått tolv kampers karantene for det røde kortet han pådro seg etter situasjonen der Jesus de Miguel fikk hjertestans og senere døde.\nDet er det spanske fotballforbundets disiplinærkomité so",
           "url": "https://www.nrk.no/sport/andorra-keeperen-utestengt-i-tolv-kamper-etter-dodstragedien-i-spansk-fotball-1.18081500",
           "image": "https://gfx.nrk.no/t9riFjFEg7mJ7zDO52ICbQ_w0PS9eiNueGdkhQuMVulQ.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "stories": [
-        {
-          "title": "Ingen umiddelbare konsekvenser etter ulovlige millionavtaler: Skyver ansvaret til styret",
-          "summary": "Ulovlige avtaler for 23 millioner kroner og en inhabil rektor får foreløpig ingen konsekvenser. Nå må skolestyret ved Fagskolen Vestfold og Telemark rydde opp.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/ingen-umiddelbare-konsekvenser-etter-ulovlige-millionavtaler_-skyver-ansvaret-til-styret-1.18080442",
-          "image": "https://gfx.nrk.no/eKNDWGnjWIX3Zk9Mcz_zzgEuQ5aXmNmyAcAzmVpWO4yQ.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Noreg-profil har fått nok av TV-grep: – Det er tullete",
-          "summary": "Julian Ryerson (28) blei «offer» for kroppskameraa til dommarane i VM. No vil han rett og slett avskaffe Fifas nyvinning.",
-          "url": "https://www.nrk.no/sport/ryerson-har-fatt-nok-av-_refcam__-_-det-er-tullete-1.18079436",
-          "image": "https://gfx.nrk.no/wbjd0hUwXKFWbsIkx4rNfw4oJpjQ7uiRZ_alzwo3BGuA.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Landslagsprofil reagerer på tribuneskandalen: – Fetteren min sto en meter unna",
-          "summary": "En i familien til Bodø/Glimt-stjernen Patrick Berg opplevde tribunekollapsen i Tromsø på nært hold.\nDet var i søndagens storkamp mellom Tromsø og Bodø/Glimt at deler av bortetribunen ga etter. Én Glimt-supporter måtte ti",
-          "url": "https://www.nrk.no/sport/landslagsprofil-reagerer-pa-tribuneskandalen_-_-fetteren-min-sto-en-meter-unna-1.18080931",
-          "image": "https://gfx.nrk.no/pZVqlF8kCx_43DyvOSle_w6LhjgnQGxBcL--b5p_7MdQ.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Lilleberg tilbake i Lightning-seier – Surt tap for Brandsegg-Nygård",
-          "summary": "Emil Lilleberg var tilbake i troppen da Tampa Bay Lightning torsdag vant 3-1 borte mot Columbus Blue Jackets. Michael Brandsegg-Nygårds Red Wings tapte sin kamp etter å ha ledet 4-1.\nLilleberg har ikke vært med i Lightni",
-          "url": "https://www.nrk.no/sport/lilleberg-tilbake-i-lightning-seier-_-surt-tap-for-brandsegg-nygard-1.18080927",
-          "image": "https://gfx.nrk.no/p2PYG1LbOv1Sl69SA_ylAwlW7X6dX1DABjY5NFMrAbzQ.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Italiensk jubel tross tabbe fra Donnarumma",
-          "summary": "Italia overtar ledelsen i gruppe A1 i nasjonsligaen etter at de vant 3–1 hjemme mot Frankrike.\nDet var franskmennene som tok ledelsen etter en brøler av Italia-målvakt Gianluigi Donnarumma.\nManchester City-målvakten send",
-          "url": "https://www.nrk.no/sport/italiensk-jubel-tross-tabbe-fra-donnarumma-1.18080797",
-          "image": "https://gfx.nrk.no/zJYm2CpULGGFeS4x4U1H7gh_d-K3f-1enSAg1t3THy_g.jpg",
           "category": "Sport"
         }
       ]

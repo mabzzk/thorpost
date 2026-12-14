@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "month": 12,
-  "day": 13,
+  "day": 14,
   "events": [
     {
-      "year": 1758,
-      "text": "The English transport ship Duke William sinks in the North Atlantic, killing over 360 people.",
-      "url": "https://en.wikipedia.org/wiki/Duke_William_(ship)",
-      "thumbnail": "",
+      "year": 1863,
+      "text": "American Civil War: The Confederate victory under General James Longstreet at the Battle of Bean's Station in East Tennessee ends the Knoxville Campaign, but achieves very little as Longstreet returns to Virginia next spring.",
+      "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1949,
-      "text": "The Knesset votes to move the capital of Israel from Tel Aviv to Jerusalem.",
-      "url": "https://en.wikipedia.org/wiki/Knesset",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Israeli_Knesset_Composition_2026.svg/330px-Israeli_Knesset_Composition_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1925,
+      "text": "Wozzeck, Alban Berg's first opera, is premiered at the Berlin State Opera conducted by Erich Kleiber.",
+      "url": "https://en.wikipedia.org/wiki/Wozzeck",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg/330px-Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1977,
-      "text": "Air Indiana Flight 216 crashes near Evansville Regional Airport, killing 29, including the University of Evansville basketball team, support staff, and boosters of the team.",
-      "url": "https://en.wikipedia.org/wiki/Air_Indiana_Flight_216",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Douglas_DC-3%2C_SE-CFP.jpg/330px-Douglas_DC-3%2C_SE-CFP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1985,
+      "text": "Wilma Mankiller takes office as the first woman elected to serve as Principal Chief of the Cherokee Nation.",
+      "url": "https://en.wikipedia.org/wiki/Wilma_Mankiller",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wilma_Headshot.png/330px-Wilma_Headshot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
