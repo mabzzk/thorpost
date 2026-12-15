@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -9,11 +9,25 @@
       "category": "Larvik"
     },
     {
+      "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+      "summary": "",
+      "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+      "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+      "category": "Friidrett"
+    },
+    {
+      "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+      "summary": "",
+      "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+      "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+      "category": "Sport"
+    },
+    {
       "title": "Solbergs Anaheim med seier i Canada",
       "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
       "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
       "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
-      "category": "Friidrett"
+      "category": "Sport"
     },
     {
       "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
@@ -21,23 +35,49 @@
       "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
       "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
       "category": "Sport"
-    },
-    {
-      "title": "Unggutt med marerittkamp for United: – Fryktelig å se på",
-      "summary": "Manchester United gikk på sitt åttende tap for sesongen mot Crystal Palace. Manchester United-spiller Ayden Heaven var en av spillerne som fikk krass kritikk.",
-      "url": "https://www.nrk.no/sport/unggutt-med-marerittkamp-for-united_-_-fryktelig-a-se-pa-1.18096595",
-      "image": "https://gfx.nrk.no/xsdyojemBAmmNGdjRkwszQ7Wsq5vpYzmZCQbxcm8Pz-Q.jpg",
-      "category": "Sport"
-    },
-    {
-      "title": "Tvilling­søsteren døde brått – da ble en gnist tent i Petter (23)",
-      "summary": "Da tvillingsøsteren falt om under en treningsøkt, snudde alt for Petter Saltvik. Nå dokumenterer han ferden mot drømmen om VM-gull i Hyrox for tusenvis av følgere.",
-      "url": "https://www.nrk.no/sport/tvillingsosteren-til-petter-saltvik-dode-bratt-_-da-ble-en-gnist-tent-i-petter-1.18078161",
-      "image": "https://gfx.nrk.no/aQiq5ekyGkO71UoZvSvd4gPUke1yjDA0nshijEBEbZnw.jpg",
-      "category": "Sport"
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-14",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+          "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag.\nKirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge.\n24-åringen vant med 89,93 poeng og h",
+          "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
+          "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Unggutt med marerittkamp for United: – Fryktelig å se på",
+          "summary": "Manchester United gikk på sitt åttende tap for sesongen mot Crystal Palace. Manchester United-spiller Ayden Heaven var en av spillerne som fikk krass kritikk.",
+          "url": "https://www.nrk.no/sport/unggutt-med-marerittkamp-for-united_-_-fryktelig-a-se-pa-1.18096595",
+          "image": "https://gfx.nrk.no/xsdyojemBAmmNGdjRkwszQ7Wsq5vpYzmZCQbxcm8Pz-Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Tvilling­søsteren døde brått – da ble en gnist tent i Petter (23)",
+          "summary": "Da tvillingsøsteren falt om under en treningsøkt, snudde alt for Petter Saltvik. Nå dokumenterer han ferden mot drømmen om VM-gull i Hyrox for tusenvis av følgere.",
+          "url": "https://www.nrk.no/sport/tvillingsosteren-til-petter-saltvik-dode-bratt-_-da-ble-en-gnist-tent-i-petter-1.18078161",
+          "image": "https://gfx.nrk.no/aQiq5ekyGkO71UoZvSvd4gPUke1yjDA0nshijEBEbZnw.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Erling Braut Haaland brukes for mye i dekningen av City-skandalen, mener Ståle Solbakken. Lørdag uttalte spissen seg om saken for første gang.",
           "url": "https://www.nrk.no/sport/haaland-om-city-skandalen_-_-et-sporsmal-jeg-sliter-med-a-svare-pa-1.18082019",
           "image": "https://gfx.nrk.no/K0bqvbrZ1KS2d6vyoLY6MgCRS2PYSh3s5IlEjS4rFv1Q.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "stories": [
-        {
-          "title": "Ikkje «friluftsliv» nok – speidarane må selje arvesølvet",
-          "summary": "Dei søv i telt og fyrer bål, men sju nye ord i ei statleg forskrift gjer at speidarane mistar støtte. Tøff økonomi gjer at speidarhyttene blir selde unna.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/mange-speidargrupper-slit-okonomisk-fordi-dei-verken-blir-rekna-som-kultur-eller-idrett-1.18031342",
-          "image": "https://gfx.nrk.no/mNJPZdqZ-Z-8uo-T7J7f1AsmNEiIAy0EMls-6yFEzecg.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Tidligere friidrettskjempe må møte i retten – tiltalt for kroppskrenkelse",
-          "summary": "Den tidligere friidrettsstjernen Stefan Holm er tiltalt for kroppskrenkelse i forbindelse med en bokmesse i Göteborg tidligere i år, opplyser svensk påtalemyndighet.\nIfølge tiltalen skal Holm ha «tatt tak i fornærmede ru",
-          "url": "https://www.nrk.no/sport/tidligere-friidrettskjempe-ma-mote-i-retten-_-tiltalt-for-kroppskrenkelse-1.18081077",
-          "image": "https://gfx.nrk.no/PTAQl5neHxiXu0gCztyESwDH8OuqRKIc1106h6ldVNiA.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Thorir Hergeirsson får ny håndballjobb",
-          "summary": "Den tidligere kvinnelandslagstreneren Thorir Hergeirsson trer inn i rollen som toppidrettssjef i det islandske håndballforbundet (HSÍ), skriver forbundet i en pressemelding.\nDagbladet var først ute med saken i Norge.\nHan",
-          "url": "https://www.nrk.no/sport/thorir-hergeirsson-far-ny-handballjobb-1.18081599",
-          "image": "https://gfx.nrk.no/rmLFJVTh4TuDA2asZITacQCCnB_CZJd6v94io6hVaFqg.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Nederland med knockout i Nasjonsligaen",
-          "summary": "Nederland skrudde verkeleg på turboen under nasjonsligamøtet mot Hellas fredag kveld.\nFør kampen var Hellas gruppeleiar og utan tap, men det skulle fort endre seg. Crysencio Summerville opna ballet etter 6 minutt. Det gr",
-          "url": "https://www.nrk.no/sport/nederland-med-knockout-i-nasjonsligaen-1.18081680",
-          "image": "https://gfx.nrk.no/DBS9Xc8pW3-9p8cGghF8swcnu-2bG1RB57pGJ3fCpx5w.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Andorra-keeperen utestengt i tolv kamper etter dødstragedien i spansk fotball",
-          "summary": "Andorra-keeper Jesus Owono har fått tolv kampers karantene for det røde kortet han pådro seg etter situasjonen der Jesus de Miguel fikk hjertestans og senere døde.\nDet er det spanske fotballforbundets disiplinærkomité so",
-          "url": "https://www.nrk.no/sport/andorra-keeperen-utestengt-i-tolv-kamper-etter-dodstragedien-i-spansk-fotball-1.18081500",
-          "image": "https://gfx.nrk.no/t9riFjFEg7mJ7zDO52ICbQ_w0PS9eiNueGdkhQuMVulQ.jpg",
           "category": "Sport"
         }
       ]

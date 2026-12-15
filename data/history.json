@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "month": 12,
-  "day": 14,
+  "day": 15,
   "events": [
     {
-      "year": 1863,
-      "text": "American Civil War: The Confederate victory under General James Longstreet at the Battle of Bean's Station in East Tennessee ends the Knoxville Campaign, but achieves very little as Longstreet returns to Virginia next spring.",
+      "year": 1862,
+      "text": "American Civil War: The Battle of Fredericksburg ends in a Union defeat as General Ambrose Burnside withdraws the Army of the Potomac across the Rappahannock River.",
       "url": "https://en.wikipedia.org/wiki/American_Civil_War",
       "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1925,
-      "text": "Wozzeck, Alban Berg's first opera, is premiered at the Berlin State Opera conducted by Erich Kleiber.",
-      "url": "https://en.wikipedia.org/wiki/Wozzeck",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg/330px-Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1933,
+      "text": "Anarchist insurrection suppressed in Zaragoza, Spain.",
+      "url": "https://en.wikipedia.org/wiki/Anarchist_insurrection_of_December_1933",
+      "thumbnail": "",
       "lang": "en"
     },
     {
-      "year": 1985,
-      "text": "Wilma Mankiller takes office as the first woman elected to serve as Principal Chief of the Cherokee Nation.",
-      "url": "https://en.wikipedia.org/wiki/Wilma_Mankiller",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wilma_Headshot.png/330px-Wilma_Headshot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1973,
+      "text": "John Paul Getty III, grandson of American billionaire J. Paul Getty, is found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10.",
+      "url": "https://en.wikipedia.org/wiki/John_Paul_Getty_III",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/John_Paul_Getty_III.jpg/330px-John_Paul_Getty_III.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

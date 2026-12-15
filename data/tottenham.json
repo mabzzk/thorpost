@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "season": "2026-2027",
   "badge_url": "",
   "recent_results": [
+    {
+      "date": "2026-12-14",
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
+      "home_score": 2,
+      "away_score": 0,
+      "competition": "Premier League",
+      "result": "L"
+    },
     {
       "date": "2026-12-06",
       "home": "Tottenham Hotspur FC",
@@ -38,21 +47,12 @@
       "away_score": 0,
       "competition": "Premier League",
       "result": "W"
-    },
-    {
-      "date": "2026-11-07",
-      "home": "Leeds United FC",
-      "away": "Tottenham Hotspur FC",
-      "home_score": 1,
-      "away_score": 0,
-      "competition": "Premier League",
-      "result": "L"
     }
   ],
   "next_match": {
-    "date": "2026-12-14",
-    "time": "20:00",
-    "home": "Hull City AFC",
+    "date": "2026-12-19",
+    "time": "17:30",
+    "home": "Liverpool FC",
     "away": "Tottenham Hotspur FC",
     "competition": "Premier League",
     "venue": ""
@@ -115,7 +115,7 @@
     },
     {
       "pos": 6,
-      "team": "Leeds United FC",
+      "team": "Hull City AFC",
       "played": 15,
       "won": 6,
       "drawn": 6,
@@ -126,6 +126,17 @@
     },
     {
       "pos": 7,
+      "team": "Leeds United FC",
+      "played": 15,
+      "won": 6,
+      "drawn": 6,
+      "lost": 3,
+      "gd": 7,
+      "points": 24,
+      "is_spurs": false
+    },
+    {
+      "pos": 8,
       "team": "Chelsea FC",
       "played": 15,
       "won": 7,
@@ -136,7 +147,7 @@
       "is_spurs": false
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Aston Villa FC",
       "played": 15,
       "won": 5,
@@ -147,7 +158,7 @@
       "is_spurs": false
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United FC",
       "played": 15,
       "won": 6,
@@ -158,7 +169,7 @@
       "is_spurs": false
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "AFC Bournemouth",
       "played": 15,
       "won": 6,
@@ -169,24 +180,13 @@
       "is_spurs": false
     },
     {
-      "pos": 11,
-      "team": "Hull City AFC",
-      "played": 14,
-      "won": 5,
-      "drawn": 6,
-      "lost": 3,
-      "gd": 5,
-      "points": 21,
-      "is_spurs": false
-    },
-    {
       "pos": 12,
       "team": "Tottenham Hotspur FC",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 5,
-      "lost": 4,
-      "gd": 3,
+      "lost": 5,
+      "gd": 1,
       "points": 20,
       "is_spurs": true
     },
