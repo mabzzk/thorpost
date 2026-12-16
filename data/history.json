@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "month": 12,
-  "day": 15,
+  "day": 16,
   "events": [
     {
-      "year": 1862,
-      "text": "American Civil War: The Battle of Fredericksburg ends in a Union defeat as General Ambrose Burnside withdraws the Army of the Potomac across the Rappahannock River.",
-      "url": "https://en.wikipedia.org/wiki/American_Civil_War",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1761,
+      "text": "Seven Years' War: After a four-month siege, the Russians under Pyotr Rumyantsev take the Prussian fortress of Kołobrzeg.",
+      "url": "https://en.wikipedia.org/wiki/Seven_Years'_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Seven_Years%27_War_Collage.jpg/330px-Seven_Years%27_War_Collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1933,
-      "text": "Anarchist insurrection suppressed in Zaragoza, Spain.",
-      "url": "https://en.wikipedia.org/wiki/Anarchist_insurrection_of_December_1933",
-      "thumbnail": "",
+      "year": 1883,
+      "text": "Tonkin Campaign: French forces capture the Sơn Tây citadel.",
+      "url": "https://en.wikipedia.org/wiki/Tonkin_campaign",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Prise_de_Bac-Ninh.jpg/330px-Prise_de_Bac-Ninh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1973,
-      "text": "John Paul Getty III, grandson of American billionaire J. Paul Getty, is found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10.",
-      "url": "https://en.wikipedia.org/wiki/John_Paul_Getty_III",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/John_Paul_Getty_III.jpg/330px-John_Paul_Getty_III.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1971,
+      "text": "The United Kingdom recognizes Bahrain's independence, which is commemorated annually as Bahrain's National Day.",
+      "url": "https://en.wikipedia.org/wiki/Bahrain",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/330px-Flag_of_Bahrain.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
