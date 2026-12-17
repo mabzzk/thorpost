@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "prices": [
     {
       "name": "Jernmalm (SGX)",
       "symbol": "TIO=F",
       "unit": "USD/t",
-      "price": 89.83,
+      "price": 89.55,
       "currency": "USD",
-      "change": 0.12,
-      "change_pct": 0.13
+      "change": -0.28,
+      "change_pct": -0.31
     },
     {
       "name": "Stål HRC (USA)",
       "symbol": "HRC=F",
       "unit": "USD/t",
-      "price": 1419.0,
+      "price": 1415.0,
       "currency": "USD",
-      "change": 0.0,
-      "change_pct": 0.0
+      "change": -4.0,
+      "change_pct": -0.28
     },
     {
       "name": "Kull (Newcastle)",

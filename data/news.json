@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-16",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+          "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag.\nKirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge.\n24-åringen vant med 89,93 poeng og h",
+          "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
+          "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Tyskland er klare for kvartfinale i Nasjonsligaen etter å ha feid over Nederland på hjemmebane. Nederland gikk på sitt største tap på 67 år.\nLandslagssjef Jürgen Klopp var etter oppgjøret full av lovord om Florian Wirtz.",
           "url": "https://www.nrk.no/sport/klopp-roser-wirtz-etter-storseier_-_-ble-sjokkert-da-jeg-sa-ham-1.18083122",
           "image": "https://gfx.nrk.no/llHJ3u_S09kHX3L9GBEYiwBDY9O2cbS_ITVpDLRGovlg.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "stories": [
-        {
-          "title": "Barn må vente fleire veker på avhøyr hos barnehuset: – Frykteleg ille",
-          "summary": "Lova krev at tilrettelagde avhøyr av barn skal gjerast innan tre veker. I Sandefjord er ventetida no opptil fem veker.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/barn-ma-vente-fleire-veker-pa-avhoyr-hos-barnehuset-1.18074748",
-          "image": "https://gfx.nrk.no/FZQI0j5_bTb7dsL1UTz6igkj3kKqKfE7AC3yMI3m6XsA.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Klopp ut mot Infantino: – Trodde ikke det kunne bli verre",
-          "summary": "Gianni Infantinos dager som Fifa-president bør være talte, mener trenerprofilen Jürgen Klopp.\nDen tyske landslagssjefen sier det beste for fotballen er å få en leder som bryr seg om sporten.\n– Jeg har fulgt fotball i man",
-          "url": "https://www.nrk.no/sport/klopp-ut-mot-infantino_-_-trodde-ikke-det-kunne-bli-verre-1.18082496",
-          "image": "https://gfx.nrk.no/uED1lIJ5jbXQcTpHSISwCgfZl3O71V3prF_X315gdzCg.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Klæbo avslører tidsnød for bryllupsplaner: – Må se hva vi rekker",
-          "summary": "Johannes Høsflot Klæbo og forloveden Pernille Døsvik kan komme til å gifte seg neste år, men i så fall haster det med å få viktige avklaringer på plass.\nDet er i et intervju med Adresseavisen at langrennskongen fra Trond",
-          "url": "https://www.nrk.no/sport/klaebo-avslorer-tidsnod-for-bryllupsplaner_-_-ma-se-hva-vi-rekker-1.18082489",
-          "image": "https://gfx.nrk.no/RKlInyoxuOfYjjjCln4gSwVnoekDIfXMoRICw7_Sup9Q.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Dramaserie tok plutseleg av: – Kona kommenterer det kvar gong",
-          "summary": "I sommar blei plutseleg ein serie frå 2008 ein av dei mest sette på Netflix i Noreg. Truleg skal Patrick Berg ha noko av æra for det.",
-          "url": "https://www.nrk.no/sport/the-mentalist-tok-plutseleg-av-pa-netflix_-_-kona-kommenterer-det-kvar-gong-1.18082236",
-          "image": "https://gfx.nrk.no/u2jYsgGuIfke36UQRErImApF_wH5pYy8FzhYta5zabUw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Belgia knuste Italia i skjebnekampen – Frankrike vant gruppen",
-          "summary": "Før siste runde var det svært tett i gruppe A1 av nasjonsligaen. Frankrike og Italia var én og to med ti poeng, mens Belgia var poenget bak.\nMaxim De Cuyper, Nathan Ngoy og Jeremy Doku sørget for 3-1-ledelse til Belgia m",
-          "url": "https://www.nrk.no/sport/belgia-knuste-italia-i-skjebnekampen-_-frankrike-vant-gruppen-1.18082447",
-          "image": "https://gfx.nrk.no/bzLiWH-5nZtXijwbyDAxhQH_yTqgo48smWBOmKp5pDSQ.jpg",
           "category": "Sport"
         }
       ]
