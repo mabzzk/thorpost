@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "today": {
-    "date": "2026-12-17",
-    "symbol": "clearsky_day",
-    "temp_max": 2.1,
-    "temp_min": -0.1,
-    "wind_speed": 1.4,
-    "precipitation": 0.0
-  },
-  "tomorrow": {
     "date": "2026-12-18",
     "symbol": "cloudy",
-    "temp_max": 5.3,
-    "temp_min": 1.3,
-    "wind_speed": 4.6,
-    "precipitation": 20.0
+    "temp_max": 5.4,
+    "temp_min": 0.6,
+    "wind_speed": 5.5,
+    "precipitation": 22.1
+  },
+  "tomorrow": {
+    "date": "2026-12-19",
+    "symbol": "heavyrain",
+    "temp_max": 5.6,
+    "temp_min": 3.8,
+    "wind_speed": 5.2,
+    "precipitation": 18.9
   },
   "water": {
-    "ocean": 4.3
+    "ocean": 4.9
   },
   "sun": {
-    "sunrise": "09:10",
+    "sunrise": "09:11",
     "sunset": "15:21"
   },
-  "remark": "Kaldt i dag. Varmmat, tykke sokker og en god film er dagens oppskrift.",
-  "thought": "Lykke er ikke å få det du vil, men å ville det du har.",
+  "remark": "Styrtregn! Perfekt dag for en god kopp kaffe og en god bok hjemme.",
+  "thought": "En klok mann snakker fordi han har noe å si; en tosk fordi han må si noe. – Platon",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-17"
+  "pollen_updated": "2026-12-18"
 }

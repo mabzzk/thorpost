@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "month": 12,
-  "day": 17,
+  "day": 18,
   "events": [
     {
-      "year": 1807,
-      "text": "Napoleonic Wars: France issues the Milan Decree, which confirms the Continental System.",
-      "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Napoleonic_Wars_%28revision%29.jpg/330px-Napoleonic_Wars_%28revision%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1854,
+      "text": "The Legislative Assembly of the Province of Canada abolishes the seigneurial system.",
+      "url": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_the_Province_of_Canada",
+      "thumbnail": "",
       "lang": "en"
     },
     {
-      "year": 1938,
-      "text": "Otto Hahn discovers the nuclear fission of the heavy element uranium, the scientific and technological basis of nuclear energy.",
-      "url": "https://en.wikipedia.org/wiki/Otto_Hahn",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Otto_Hahn_1970.jpg/330px-Otto_Hahn_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1944,
+      "text": "World War II: XX Bomber Command responds to the Japanese Operation Ichi-Go offensive by dropping five hundred tons of incendiary bombs on a supply base in Hankow, China.",
+      "url": "https://en.wikipedia.org/wiki/XX_Bomber_Command",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/40bg-42-6310takeoff-from-Chakulia-6-1944.jpg/330px-40bg-42-6310takeoff-from-Chakulia-6-1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1973,
-      "text": "Thirty passengers are killed in an attack by Palestinian terrorists on Rome's Leonardo da Vinci–Fiumicino Airport.",
-      "url": "https://en.wikipedia.org/wiki/1973_Rome_airport_attacks_and_hijacking",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Strage_di_Fiumicino_1973_%281_of_11%29.jpg/330px-Strage_di_Fiumicino_1973_%281_of_11%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1995,
+      "text": "A Lockheed L-188 Electra crashes in Jamba, Cuando, Angola, killing 141 people.",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_L-188_Electra",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Varig_Lockheed_L-188A_Electra_Groves-1.jpg/330px-Varig_Lockheed_L-188A_Electra_Groves-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
