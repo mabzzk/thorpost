@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "today": {
-    "date": "2026-12-18",
-    "symbol": "cloudy",
-    "temp_max": 5.4,
-    "temp_min": 0.6,
-    "wind_speed": 5.5,
-    "precipitation": 22.1
+    "date": "2026-12-19",
+    "symbol": "lightrain",
+    "temp_max": 5.9,
+    "temp_min": 4.2,
+    "wind_speed": 4.2,
+    "precipitation": 4.5
   },
   "tomorrow": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "symbol": "heavyrain",
-    "temp_max": 5.6,
-    "temp_min": 3.8,
-    "wind_speed": 5.2,
-    "precipitation": 18.9
+    "temp_max": 4.4,
+    "temp_min": 2.7,
+    "wind_speed": 2.9,
+    "precipitation": 14.6
   },
   "water": {
-    "ocean": 4.9
+    "ocean": 4.3
   },
   "sun": {
     "sunrise": "09:11",
-    "sunset": "15:21"
+    "sunset": "15:22"
   },
-  "remark": "Styrtregn! Perfekt dag for en god kopp kaffe og en god bok hjemme.",
-  "thought": "En klok mann snakker fordi han har noe å si; en tosk fordi han må si noe. – Platon",
+  "remark": "Lett regn i dag. Paraply er lurt, men ikke la det ødelegge dagen.",
+  "thought": "Det finnes ikke dårlig vær — bare dårlige klær.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-18"
+  "pollen_updated": "2026-12-19"
 }
