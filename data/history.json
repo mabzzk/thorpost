@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "month": 12,
-  "day": 19,
+  "day": 20,
   "events": [
     {
-      "year": 1828,
-      "text": "Vice President of the United States John C. Calhoun sparks the Nullification Crisis when he anonymously publishes the South Carolina Exposition and Protest, protesting the Tariff of 1828.",
-      "url": "https://en.wikipedia.org/wiki/Vice_President_of_the_United_States",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Seal_of_the_Vice_President_of_the_United_States.svg/330px-Seal_of_the_Vice_President_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1915,
+      "text": "World War I: The last Australian troops are evacuated from Gallipoli.",
+      "url": "https://en.wikipedia.org/wiki/World_War_I",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/330px-Bataille_de_Verdun_1916.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1941,
-      "text": "World War II: Limpet mines placed by Italian divers heavily damage HMS Valiant and HMS Queen Elizabeth in Alexandria harbour.",
-      "url": "https://en.wikipedia.org/wiki/Limpet_mine",
-      "thumbnail": "",
+      "year": 1955,
+      "text": "Cardiff is proclaimed the capital city of Wales, United Kingdom.",
+      "url": "https://en.wikipedia.org/wiki/Cardiff",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cardiff_Bay_WMC.jpg/330px-Cardiff_Bay_WMC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1986,
-      "text": "Mikhail Gorbachev, leader of the Soviet Union, releases Andrei Sakharov and his wife from exile in Gorky.",
-      "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg/330px-RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1988,
+      "text": "War on drugs: The United Nations agrees upon and promulgates the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, one of three major drug control treaties currently in force.",
+      "url": "https://en.wikipedia.org/wiki/War_on_drugs",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Just_say_no_%284647883256%29.jpg/330px-Just_say_no_%284647883256%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

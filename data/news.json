@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-19",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+          "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag.\nKirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge.\n24-åringen vant med 89,93 poeng og h",
+          "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
+          "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Ada Hegerberg var plassert på benken sammen med Ingrid Syrstad Engen da Arsenal tok imot Lyon i Mesterligaen. Frida Maanum startet kampen for hjemmelaget.\nDe franske mestrene var suverene mot den engelske hovedstadsklubb",
           "url": "https://www.nrk.no/sport/ada-hegerberg-pa-benken-da-lyon-slo-frida-maanums-arsenal-1.18085476",
           "image": "https://gfx.nrk.no/S7l3Pgre-rPCXeRPKmTUHQTiWJM1NBDIRBtsfMvWizaQ.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "stories": [
-        {
-          "title": "Slik kan Indre Havn bli: – Skal spille litt på Larviks historie",
-          "summary": "Boliger, arbeidsplasser, kafeer og en helt ny strandpromenade. Planene for Indre Havn skal være unikt for byen, ifølge prosjektlederen.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/slik-kan-indre-havn-i-larvik-bli-1.18084509",
-          "image": "https://gfx.nrk.no/crstjhdbwnnrp_crU4eX2gQ-5Gj7P_QhaXqj1VA-THdw.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Norsk VM-gull i parabordtennis: – Ein surrealistiske følelse",
-          "summary": "Norske Krizander Magnussen (20) vann sin første VM-tittel i sitt første forsøk, under meisterskapet i parabordtennis i Pattaya, Thailand.\n– Det er ein surrealistiske følelse, eg skjønnar ikkje at det er sant, sa han til ",
-          "url": "https://www.nrk.no/sport/norsk-vm-gull-i-parabordtennis_-_-ein-surrealistiske-folelse-1.18084659",
-          "image": "https://gfx.nrk.no/7JwNKtROBumHAkJfJdxBww912V_niWt0yngBwjcZy6mQ.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Brandsegg-Nygård og Red Wings tapte jubileumskamp",
-          "summary": "Michael Brandsegg-Nygård og hans Detroit Red Wings røk på nok et nederlag da Boston Bruins slo dem 4-1 på hjemmeis i NHL onsdag kveld amerikansk tid.\nDetroit-laget sklir nedover tabellen i den østlige avdelingen og står ",
-          "url": "https://www.nrk.no/sport/brandsegg-nygard-og-red-wings-tapte-jubileumskamp-1.18084654",
-          "image": "https://gfx.nrk.no/Za-ru3lqUvYFWirHBIUZjwjAOMcRn84TM4xuB5mfYfMA.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Noreg-profilen håpar han blir seld: – Kryssar fingrane",
-          "summary": "David Møller Wolfe (24) har forelska seg i Hamburg på fleire måtar. No håpar han klubben kjøper han ut av kontrakten med Wolverhampton.",
-          "url": "https://www.nrk.no/sport/noreg-profilen-hapar-han-blir-seld_-_-kryssar-fingrane-1.18081806",
-          "image": "https://gfx.nrk.no/bkYihvfn8CQHJWG9jbeRRwNjh5LOwzu-0N97XphYmaDA.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Bekrefter etter rykteflom: Formel 1-profil fortsetter",
-          "summary": "Valtteri Bottas blir å se i Cadillac-bilen også i Formel 1-sesongen i 2027.\nDet bekrefter laget onsdag.\n«Til den det måtte angå, jeg blir», står det på et bilde av den finske 37-åringen.\nMeldingen er en referanse til da ",
-          "url": "https://www.nrk.no/sport/bekrefter-etter-rykteflom_-formel-1-profil-fortsetter-1.18084605",
-          "image": "https://gfx.nrk.no/dRvmBpjhrQNNwdxZD2A00gKWj9ijjvJjVaQqg2PT0H5w.jpg",
           "category": "Sport"
         }
       ]
