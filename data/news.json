@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+          "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag.\nKirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge.\n24-åringen vant med 89,93 poeng og h",
+          "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
+          "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Russiske leiarar og politikarar er i fistel over at kunstløpprofilane deira ikkje får komme inn i Finland til helgas Grand Prix.",
           "url": "https://www.nrk.no/sport/russarar-blir-utestengde-fra-kunstlop-i-finland-_-moskva-rasar-1.18084544",
           "image": "https://gfx.nrk.no/xaZN5ZBk_Pd7t79cQ2LpvAZ0nGm-LBczfI2P4RpaE1FQ.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "stories": [
-        {
-          "title": "Her førebur han seg på ein vinter med kjeft",
-          "summary": "Ånund Lid Byggland (36) har nok ikkje mykje ros i vente i sin nye jobb. NRK fekk vere med på eit eksklusivt pusterom før det heile brakar laus.",
-          "url": "https://www.nrk.no/sport/xl/her-forebur-anund-lid-byggland-seg-pa-ein-vinter-med-kjeft-1.18072113",
-          "image": "https://gfx.nrk.no/q6Uoa_DM4erJNFtpJOmmpwoixXi4NChTOTh9LDx-29Iw.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Sykkelstjernen Tobias Foss ble lurt etter bryllup – nå går han langrennsåpningen på Beitostølen",
-          "summary": "Sykkelverdensmester Tobias Foss bytter ut asfalt med snø og stiller i langrennssprinten på Beitostølen lørdag. Det var ikke hans eget valg, avslører han.\nDen 29 år gamle Vingrom-syklisten er den desidert største overrask",
-          "url": "https://www.nrk.no/sport/sykkelstjernen-tobias-foss-ble-lurt-etter-bryllup-_-na-gar-han-langrennsapningen-pa-beitostolen-1.18085302",
-          "image": "https://gfx.nrk.no/FYxMGAXCh-ab67GzzGIbOwXFaW05aAgL_E2BGLIV6kZA.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "England straffes for supporterrop",
-          "summary": "England er ilagt et betinget forbud mot å selge billetter til én bortekamp som følge av «rasistisk og/eller diskriminerende oppførsel» fra lagets supportere i kampen mot Spania søndag.\nDet melder det europeiske fotballfo",
-          "url": "https://www.nrk.no/sport/england-straffes-for-supporterrop-1.18085536",
-          "image": "https://gfx.nrk.no/aBC-4cim1enu2eiRAaTDUANgyEwTNFhw0FP7IMoa28Uw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Solberg fikk NHL-debuten – fire nordmenn med spilletid i årets sesong",
-          "summary": "Stian Solberg (20) ble den fjerde nordmannen med istid i årets NHL-sesong da han debuterte for Anaheim Ducks borte mot Colorado Avalanche torsdag kveld amerikansk tid.\nSolberg og Ducks hang greit med i førsteperioden på ",
-          "url": "https://www.nrk.no/sport/solberg-fikk-nhl-debuten-_-fire-nordmenn-med-spilletid-i-arets-sesong-1.18085538",
-          "image": "https://gfx.nrk.no/CmkHE50v2lR33XV5GOCtBgML8IMOTuKLO9x3XTFPZ3JQ.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Ada Hegerberg på benken da Lyon slo Frida Maanums Arsenal",
-          "summary": "Ada Hegerberg var plassert på benken sammen med Ingrid Syrstad Engen da Arsenal tok imot Lyon i Mesterligaen. Frida Maanum startet kampen for hjemmelaget.\nDe franske mestrene var suverene mot den engelske hovedstadsklubb",
-          "url": "https://www.nrk.no/sport/ada-hegerberg-pa-benken-da-lyon-slo-frida-maanums-arsenal-1.18085476",
-          "image": "https://gfx.nrk.no/S7l3Pgre-rPCXeRPKmTUHQTiWJM1NBDIRBtsfMvWizaQ.jpg",
           "category": "Sport"
         }
       ]

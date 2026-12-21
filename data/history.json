@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "month": 12,
-  "day": 20,
+  "day": 21,
   "events": [
     {
-      "year": 1915,
-      "text": "World War I: The last Australian troops are evacuated from Gallipoli.",
-      "url": "https://en.wikipedia.org/wiki/World_War_I",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/330px-Bataille_de_Verdun_1916.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1844,
+      "text": "The Rochdale Society of Equitable Pioneers commences business at its cooperative in Rochdale, England, starting the Cooperative movement.",
+      "url": "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers",
+      "thumbnail": "",
       "lang": "en"
     },
     {
-      "year": 1955,
-      "text": "Cardiff is proclaimed the capital city of Wales, United Kingdom.",
-      "url": "https://en.wikipedia.org/wiki/Cardiff",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cardiff_Bay_WMC.jpg/330px-Cardiff_Bay_WMC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1934,
+      "text": "Lieutenant Kijé, one of Sergei Prokofiev's best-known works, premiered.",
+      "url": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kije1934.jpg/330px-Kije1934.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1988,
-      "text": "War on drugs: The United Nations agrees upon and promulgates the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, one of three major drug control treaties currently in force.",
-      "url": "https://en.wikipedia.org/wiki/War_on_drugs",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Just_say_no_%284647883256%29.jpg/330px-Just_say_no_%284647883256%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1991,
+      "text": "Dissolution of the Soviet Union: The leaders of 11 now effectively autonomous Soviet republics sign the Alma-Ata Protocol establishing the Commonwealth of Independent States in place of the collapsing Soviet Union.",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Map_of_USSR_with_SSR_names.svg/330px-Map_of_USSR_with_SSR_names.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
