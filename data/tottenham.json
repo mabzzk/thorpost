@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "season": "2026-2027",
   "badge_url": "",
   "recent_results": [
@@ -126,6 +126,17 @@
     },
     {
       "pos": 7,
+      "team": "Aston Villa FC",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "gd": 6,
+      "points": 25,
+      "is_spurs": false
+    },
+    {
+      "pos": 8,
       "team": "Newcastle United FC",
       "played": 16,
       "won": 7,
@@ -136,7 +147,7 @@
       "is_spurs": false
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Hull City AFC",
       "played": 16,
       "won": 6,
@@ -147,18 +158,18 @@
       "is_spurs": false
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Chelsea FC",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "drawn": 2,
-      "lost": 6,
-      "gd": 3,
+      "lost": 7,
+      "gd": 1,
       "points": 23,
       "is_spurs": false
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "AFC Bournemouth",
       "played": 16,
       "won": 6,
@@ -166,17 +177,6 @@
       "lost": 5,
       "gd": 0,
       "points": 23,
-      "is_spurs": false
-    },
-    {
-      "pos": 11,
-      "team": "Aston Villa FC",
-      "played": 15,
-      "won": 5,
-      "drawn": 7,
-      "lost": 3,
-      "gd": 4,
-      "points": 22,
       "is_spurs": false
     },
     {

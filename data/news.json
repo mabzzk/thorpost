@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+          "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag.\nKirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge.\n24-åringen vant med 89,93 poeng og h",
+          "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
+          "image": "https://gfx.nrk.no/UHSleW6CIvj2kpzzhGF1fwOXReeZd3fbDw5VACqh3v_Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Etter en landslagspause av de sjeldne fikk Martin Ødegaard en turbulent retur til Premier League. En «ukarakteristisk» tabbe fikk ekspertene til å reagere.",
           "url": "https://www.nrk.no/sport/premier-league_-martin-odegaard-med-tabbe-i-arsenal-smell-mot-newcastle-1.18086459",
           "image": "https://gfx.nrk.no/oOUtUr-PSABDQfPfBnZyMwl396prKRls1uvBbvGx7q8g.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "stories": [
-        {
-          "title": "Togkaoset: Vy avviser pendlernes pengekrav",
-          "summary": "Seks ukers mareritt med «buss for tog» forlenges med ytterligere én uke. – Jeg synes at vi pendlere som har månedskort burde få en kompensasjon.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/togkaoset_-vy-avviser-pendlernes-pengekrav-1.18085582",
-          "image": "https://gfx.nrk.no/ibdPYeFzz-hJospuklNUCQ6EnFLKZnoH1cy-IkcDh_EA.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Skadesmell for Kane – ute i flere måneder",
-          "summary": "Bayern München-stjernen Harry Kane (33) måtte forlate banen etter bare 20 minutter i 1–1-kampen mot Köln fredag kveld.\nKlubben bekrefter i en pressemelding at Gullballen-vinneren har pådratt seg en avrivning av et leddbå",
-          "url": "https://www.nrk.no/sport/skadesmell-for-kane-_-ute-i-flere-maneder--1.18086197",
-          "image": "https://gfx.nrk.no/JSib95I2JWO-tcpgiEG-SAjPnfxXbibBA8vFskQw6JSQ.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "«Ingen» så Norge knuse verdenseliten: – Det er litt trist",
-          "summary": "Norge utklasset konkurrentene under hoppernes sesongåpning på Lillehammer. Men publikum glimret med sitt fravær.",
-          "url": "https://www.nrk.no/sport/hopp_-_ingen_-sa-norge-knuse-verdenseliten-pa-lillehammer-1.18086088",
-          "image": "https://gfx.nrk.no/SNpARv2LsmhUsQyHcOMrMwloJ7ABbEyZW75PaKeX3ZXg.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "19-åring beklaget etter kjempebrøler: «Shit happens»",
-          "summary": "Gulljagende Bodø/Glimt gjorde stort sett som de ville på Aker Stadion. Underveis fikk Moldes unge keeperdebutant en opplevelse han neppe glemmer med det første.",
-          "url": "https://www.nrk.no/sport/eliteserien_-glimt-herjet-med-molde-_-19-aring-beklaget-keeperblemme-1.18086123",
-          "image": "https://gfx.nrk.no/88_orXIf_JiINxhVM9k9EAxRrFBRxUbB9hyNSLjxJe4g.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Russarane rasar etter at superpar blir stengt ute: – Nynazisme",
-          "summary": "Russiske leiarar og politikarar er i fistel over at kunstløpprofilane deira ikkje får komme inn i Finland til helgas Grand Prix.",
-          "url": "https://www.nrk.no/sport/russarar-blir-utestengde-fra-kunstlop-i-finland-_-moskva-rasar-1.18084544",
-          "image": "https://gfx.nrk.no/xaZN5ZBk_Pd7t79cQ2LpvAZ0nGm-LBczfI2P4RpaE1FQ.jpg",
           "category": "Sport"
         }
       ]
