@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "month": 12,
-  "day": 22,
+  "day": 23,
   "events": [
     {
-      "year": 1851,
-      "text": "India's first freight train is operated in Roorkee, to transport material for the construction of the Ganges Canal.",
-      "url": "https://en.wikipedia.org/wiki/Roorkee",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/ThomasonCollegeOfEngineeringRoorkeeEst1847.jpg/330px-ThomasonCollegeOfEngineeringRoorkeeEst1847.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1823,
+      "text": "The poem \"Account of a Visit from St. Nicholas\", also known as \"'Twas the Night Before Christmas\", is published anonymously in the Troy Sentinel.",
+      "url": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png/330px-A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1944,
-      "text": "World War II: The People's Army of Vietnam is formed to resist Japanese occupation of Indochina, now Vietnam.",
-      "url": "https://en.wikipedia.org/wiki/People's_Army_of_Vietnam",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Emblem_VPA.svg/330px-Emblem_VPA.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1947,
+      "text": "The transistor is first demonstrated at Bell Laboratories.",
+      "url": "https://en.wikipedia.org/wiki/Transistor",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Transbauformen.jpg/330px-Transbauformen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1990,
-      "text": "Lech Wałęsa is elected President of Poland.",
-      "url": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_%28cropped%29.jpg/330px-03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1978,
+      "text": "Alitalia Flight 4128 crashes into the Tyrrhenian Sea while on approach to Falcone Borsellino Airport in Palermo, Italy, killing 108.",
+      "url": "https://en.wikipedia.org/wiki/Alitalia_Flight_4128",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/I-DIKQ_DC-9-32_Alitalia.jpg/330px-I-DIKQ_DC-9-32_Alitalia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
