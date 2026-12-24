@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "today": {
-    "date": "2026-12-23",
-    "symbol": "rain",
-    "temp_max": 6.1,
-    "temp_min": 5.6,
-    "wind_speed": 5.7,
-    "precipitation": 7.5
+    "date": "2026-12-24",
+    "symbol": "lightrain",
+    "temp_max": 5.2,
+    "temp_min": 3.1,
+    "wind_speed": 2.8,
+    "precipitation": 0.9
   },
   "tomorrow": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "symbol": "cloudy",
-    "temp_max": 5.8,
-    "temp_min": 1.9,
-    "wind_speed": 3.1,
-    "precipitation": 2.8
+    "temp_max": 6.7,
+    "temp_min": 3.2,
+    "wind_speed": 1.6,
+    "precipitation": 0.2
   },
   "water": {
-    "ocean": 3.8
+    "ocean": 2.3
   },
   "sun": {
     "sunrise": "09:14",
-    "sunset": "15:23"
+    "sunset": "15:24"
   },
   "remark": "Lett regn i dag. Paraply er lurt, men ikke la det ødelegge dagen.",
-  "thought": "Glede deles ikke, den mangedobles.",
+  "thought": "Vis meg hvem du omgås, så skal jeg si deg hvem du er.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-23"
+  "pollen_updated": "2026-12-24"
 }

@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "month": 12,
-  "day": 23,
+  "day": 24,
   "events": [
     {
-      "year": 1823,
-      "text": "The poem \"Account of a Visit from St. Nicholas\", also known as \"'Twas the Night Before Christmas\", is published anonymously in the Troy Sentinel.",
-      "url": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png/330px-A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1846,
+      "text": "British acquired Labuan from the Sultanate of Brunei for Great Britain.",
+      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Labuan",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Labuan_%281912%E2%80%931946%29.svg/330px-Flag_of_Labuan_%281912%E2%80%931946%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1947,
-      "text": "The transistor is first demonstrated at Bell Laboratories.",
-      "url": "https://en.wikipedia.org/wiki/Transistor",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Transbauformen.jpg/330px-Transbauformen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1942,
+      "text": "World War II: French monarchist, Fernand Bonnier de La Chapelle, assassinates Vichy French Admiral François Darlan in Algiers, Algeria.",
+      "url": "https://en.wikipedia.org/wiki/Monarchism_in_France",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/European_monarchies.svg/330px-European_monarchies.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1978,
-      "text": "Alitalia Flight 4128 crashes into the Tyrrhenian Sea while on approach to Falcone Borsellino Airport in Palermo, Italy, killing 108.",
-      "url": "https://en.wikipedia.org/wiki/Alitalia_Flight_4128",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/I-DIKQ_DC-9-32_Alitalia.jpg/330px-I-DIKQ_DC-9-32_Alitalia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1971,
+      "text": "LANSA Flight 508 is struck by lightning and crashes in the Puerto Inca District in the Department of Huánuco in Peru, killing 91.",
+      "url": "https://en.wikipedia.org/wiki/LANSA_Flight_508",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/LANSA_Lockheed_L-188A_Electra.png/330px-LANSA_Lockheed_L-188A_Electra.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
