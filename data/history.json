@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "month": 12,
-  "day": 24,
+  "day": 25,
   "events": [
     {
-      "year": 1846,
-      "text": "British acquired Labuan from the Sultanate of Brunei for Great Britain.",
-      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Labuan",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Labuan_%281912%E2%80%931946%29.svg/330px-Flag_of_Labuan_%281912%E2%80%931946%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1254,
+      "text": "Theodore II Laskaris is crowned Byzantine emperor in Nicaea.",
+      "url": "https://en.wikipedia.org/wiki/Theodore_II_Laskaris",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Theodoros_II_Laskaris.jpg/330px-Theodoros_II_Laskaris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1942,
-      "text": "World War II: French monarchist, Fernand Bonnier de La Chapelle, assassinates Vichy French Admiral François Darlan in Algiers, Algeria.",
-      "url": "https://en.wikipedia.org/wiki/Monarchism_in_France",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/European_monarchies.svg/330px-European_monarchies.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1868,
+      "text": "Pardons for ex-Confederates: United States President Andrew Johnson grants an unconditional pardon to all Confederate veterans.",
+      "url": "https://en.wikipedia.org/wiki/Pardons_for_ex-Confederates",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Thomasmcelderrypardon1.jpg/330px-Thomasmcelderrypardon1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1971,
-      "text": "LANSA Flight 508 is struck by lightning and crashes in the Puerto Inca District in the Department of Huánuco in Peru, killing 91.",
-      "url": "https://en.wikipedia.org/wiki/LANSA_Flight_508",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/LANSA_Lockheed_L-188A_Electra.png/330px-LANSA_Lockheed_L-188A_Electra.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1976,
+      "text": "EgyptAir Flight 864, a Boeing 707-366C, crashes on approach to Don Mueang International Airport, killing 71 people.",
+      "url": "https://en.wikipedia.org/wiki/EgyptAir_Flight_864",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/SU-AXA_Aircraft.jpg/330px-SU-AXA_Aircraft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
