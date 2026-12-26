@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "month": 12,
-  "day": 25,
+  "day": 26,
   "events": [
     {
-      "year": 1254,
-      "text": "Theodore II Laskaris is crowned Byzantine emperor in Nicaea.",
-      "url": "https://en.wikipedia.org/wiki/Theodore_II_Laskaris",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Theodoros_II_Laskaris.jpg/330px-Theodoros_II_Laskaris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1811,
+      "text": "A theater fire in Richmond, Virginia kills 72 people, including the Governor of Virginia George William Smith and the president of the First National Bank of Virginia Abraham B. Venable.",
+      "url": "https://en.wikipedia.org/wiki/Richmond_Theatre_fire",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Benjamin_Tanner_-_The_Burning_of_the_Theatre_in_Richmond%2C_Virginia%2C_1811.jpg/330px-Benjamin_Tanner_-_The_Burning_of_the_Theatre_in_Richmond%2C_Virginia%2C_1811.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1868,
-      "text": "Pardons for ex-Confederates: United States President Andrew Johnson grants an unconditional pardon to all Confederate veterans.",
-      "url": "https://en.wikipedia.org/wiki/Pardons_for_ex-Confederates",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Thomasmcelderrypardon1.jpg/330px-Thomasmcelderrypardon1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1943,
+      "text": "World War II: German warship Scharnhorst is sunk off Norway's North Cape after a battle against major Royal Navy forces.",
+      "url": "https://en.wikipedia.org/wiki/World_War_II",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1976,
-      "text": "EgyptAir Flight 864, a Boeing 707-366C, crashes on approach to Don Mueang International Airport, killing 71 people.",
-      "url": "https://en.wikipedia.org/wiki/EgyptAir_Flight_864",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/SU-AXA_Aircraft.jpg/330px-SU-AXA_Aircraft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1991,
+      "text": "The Supreme Soviet of the Soviet Union meets and formally dissolves the Soviet Union, ending the Cold War.",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Soviet_of_the_Soviet_Union",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Badge_of_the_Supreme_Soviet_of_the_Soviet_Union.svg/330px-Badge_of_the_Supreme_Soviet_of_the_Soviet_Union.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

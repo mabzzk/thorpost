@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+          "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+          "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+          "image": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Aune Heggebø (2) og Felix Horn Myhre scoret målene da West Bromwich Albion slo Bolton 3-1 på bortebane onsdag. WBA er ubeseiret i åtte seriekamper.\nLaget klatret til 5.-plass på tabellen i mesterskapsserien. Det er bare ",
           "url": "https://www.nrk.no/sport/heggebo-og-myhre-skjot-wba-til-seier-1.18088828",
           "image": "https://gfx.nrk.no/5sXIPpvu_btJGoQ8PWi_qAdLSr_jg8sfna82MgWNYr8g.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "stories": [
-        {
-          "title": "Brann i flermanns­bolig i Horten",
-          "summary": "Huset er gjennomsøkt av røykdykkere, og det er ikke gjort funn av personer.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/brann-i-horten-1.18088066",
-          "image": "https://gfx.nrk.no/rV_OuULmYckl_vVIzjmuYwTLj4dpfKg-XZh7tZWoQ48w.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Reistad føler med kriserammede venninner: – Veldig synd",
-          "summary": "Henny Reistad avslører at Györs økonomiske problemer spilte inn foran sitt kommende klubbskifte.\nNylig ble det kjent at hun forlater Esbjerg og drar til franske Brest Bretagne etter inneværende sesong.\n– Det var ikke det",
-          "url": "https://www.nrk.no/sport/reistad-foler-med-kriserammede-venninner_-_-veldig-synd-1.18088141",
-          "image": "https://gfx.nrk.no/bJiBbo1ex6hTredmJ5b4QQKFC7qT0jcS48QoGVwKSnBQ.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Nusa-dobbel for Leipzig i Meisterligaen",
-          "summary": "Antonio Nusa briljerte med heile to scoringar for RB Leipzig i kampen mot franske Lens.\nNusa markerte seg allereie frå start og sørga for det andre av to mål for Leipzig i første omgang før det var gått ti minutt.\nEtter ",
-          "url": "https://www.nrk.no/sport/nusa-dobbel-for-leipzig-i-meisterligaen-1.18088054",
-          "image": "https://gfx.nrk.no/Bmz-lJELCKCbeHyF8P54uAghKQxRj9r6G1dLUA_Nmd4w.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Glimt-jubel på overtid – Knutsen feiret på seg strekk",
-          "summary": "Bodø/Glimts trener haltet etter overtidsdramaet i Mesterligaen. Nå røper han hvorfor.",
-          "url": "https://www.nrk.no/sport/bodo_glimt-med-sen-seier-mot-lask-linz-1.18087978",
-          "image": "https://gfx.nrk.no/Ycm5xsK8eh6UU3D0bB2cFgsBAEsl2Ja9VbYjooXP1stg.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Sunniva Hofstad er europameister i boksing for fjerde gong",
-          "summary": "22-åringen frå Trondheim blei europameister for fjerde gong under meisterskapen som fann stad i Poreč i Kroatia.\n– No ser eg fram mot neste konkurranse. Men først skal eg sjølvsagt feira gullmedaljen, seier ho til arrang",
-          "url": "https://www.nrk.no/sport/sunniva-hofstad-er-europameister-i-boksing-for-fjerde-gong-1.18088040",
-          "image": "https://gfx.nrk.no/UJYYkRRuittxTwAjBNz6yAWNyndXGMN3desR9TNirJ8g.jpg",
           "category": "Sport"
         }
       ]
