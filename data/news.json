@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+          "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+          "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+          "image": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Europaligakampen mellom Besiktas og Hapoel Beer-Sheva i Georgia ble torsdag midlertidig stoppet da det brøt ut slagsmål på tribunen.\nDet var spilt snaut 25 minutter da det startet. Ifølge tyrkiske medier grep politiet i ",
           "url": "https://www.nrk.no/sport/europaligakamp-midlertidig-avbrutt-etter-skandalescener-1.18089364",
           "image": "https://gfx.nrk.no/4ZKt3TGB5U8lbJsdwWla1Awdh3Cf_Ly89Kt5x-6tYCJw.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "stories": [
-        {
-          "title": "Hytteeier tapte i Høyesterett: – Jeg er overrasket",
-          "summary": "En over 40 år gammel platting og levegg på Hvasser har gått helt til topps i rettssystemet. Onsdag fikk hytteeieren en real kalddusj fra Høyesterett.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/hytteeier-tapte-i-hoyesterett_-_-jeg-er-overrasket-1.18059881",
-          "image": "https://gfx.nrk.no/2aCRxv1WrojrMTVioBzBvgQsm_GFMWq21rASCbL2k0lQ.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Bekrefter: Verdenstoeren mister Grand Slam",
-          "summary": "Jannik Sinner (25) kommer ikke på banen under Australian Open i januar.\nDen italienske tennisstjernen var nylig gjennom en kneoperasjon, og selv om han omtalte inngrepet som «lite», er det nå klart at han ikke blir klar ",
-          "url": "https://www.nrk.no/sport/bekrefter_-verdenstoeren-mister-grand-slam-1.18088840",
-          "image": "",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Dopingkarantene over for tysk skistjerne – gjør comeback i Norge fredag",
-          "summary": "Da tyske Victoria Carl (31) avga positiv dopingprøve i fjor sommer, sjokkerte det en hel langrennsverden. Nå er hun comebackklar – på norsk jord.\nCarls 18 måneder lange dopingkarantene ble nemlig avsluttet onsdag. Fredag",
-          "url": "https://www.nrk.no/sport/dopingkarantene-over-for-tysk-skistjerne-_-gjor-comeback-i-norge-fredag-1.18088830",
-          "image": "https://gfx.nrk.no/M0DHrpaj0Ke6rvOleKp9Qg7h7h-FtT0ukLT_mkr6LppQ.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Brandsegg-Nygård-assist i Red Wings-seier – Solberg og Ducks utklasset rival",
-          "summary": "Michael Brandsegg-Nygård hadde en målgivende pasning da hans Detroit Red Wings knuste Vancouver Canucks 5-1 onsdag.\n21-åringen fra Oslo fikk 13 minutter og 29 sekunder på isen i hjemmekampen på Little Caesars Arena i Det",
-          "url": "https://www.nrk.no/sport/brandsegg-nygard-assist-i-red-wings-seier-_-solberg-og-ducks-utklasset-rival-1.18088829",
-          "image": "https://gfx.nrk.no/N3VgN_L5jUQ6gGEzTI2r3AUGc3ihOxRab2q2zlrfEzrg.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Heggebø og Myhre skjøt WBA til seier",
-          "summary": "Aune Heggebø (2) og Felix Horn Myhre scoret målene da West Bromwich Albion slo Bolton 3-1 på bortebane onsdag. WBA er ubeseiret i åtte seriekamper.\nLaget klatret til 5.-plass på tabellen i mesterskapsserien. Det er bare ",
-          "url": "https://www.nrk.no/sport/heggebo-og-myhre-skjot-wba-til-seier-1.18088828",
-          "image": "https://gfx.nrk.no/5sXIPpvu_btJGoQ8PWi_qAdLSr_jg8sfna82MgWNYr8g.jpg",
           "category": "Sport"
         }
       ]

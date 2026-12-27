@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "today": {
-    "date": "2026-12-26",
-    "symbol": "lightrain",
-    "temp_max": 7.9,
-    "temp_min": 5.4,
-    "wind_speed": 8.2,
-    "precipitation": 2.6
+    "date": "2026-12-27",
+    "symbol": "partlycloudy_day",
+    "temp_max": 6.1,
+    "temp_min": 3.7,
+    "wind_speed": 4.0,
+    "precipitation": 0.2
   },
   "tomorrow": {
-    "date": "2026-12-27",
-    "symbol": "clearsky_day",
-    "temp_max": 7.2,
-    "temp_min": 2.6,
-    "wind_speed": 4.0,
-    "precipitation": 2.8
+    "date": "2026-12-28",
+    "symbol": "partlycloudy_day",
+    "temp_max": 6.1,
+    "temp_min": 2.2,
+    "wind_speed": 3.8,
+    "precipitation": 1.4
   },
   "water": {
-    "ocean": 3.2
+    "ocean": 2.4
   },
   "sun": {
     "sunrise": "09:14",
-    "sunset": "15:26"
+    "sunset": "15:27"
   },
-  "remark": "Lett regn i dag. Paraply er lurt, men ikke la det ødelegge dagen.",
-  "thought": "Alt som er verdt å gjøre, er verdt å gjøre med hjertet.",
+  "remark": "Litt av hvert fra himmelen i dag, men ingenting å klage over!",
+  "thought": "Vennskap er ett hjerte i to kropper. – Aristoteles",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-26"
+  "pollen_updated": "2026-12-27"
 }

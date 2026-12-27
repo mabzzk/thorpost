@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "prices": [
     {
       "name": "Jernmalm (SGX)",
@@ -14,10 +14,10 @@
       "name": "Stål HRC (USA)",
       "symbol": "HRC=F",
       "unit": "USD/t",
-      "price": 1421.0,
+      "price": 1466.0,
       "currency": "USD",
-      "change": 5.0,
-      "change_pct": 0.35
+      "change": 50.0,
+      "change_pct": 3.53
     },
     {
       "name": "Kull (Newcastle)",

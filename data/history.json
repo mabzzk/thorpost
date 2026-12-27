@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "month": 12,
-  "day": 26,
+  "day": 27,
   "events": [
     {
-      "year": 1811,
-      "text": "A theater fire in Richmond, Virginia kills 72 people, including the Governor of Virginia George William Smith and the president of the First National Bank of Virginia Abraham B. Venable.",
-      "url": "https://en.wikipedia.org/wiki/Richmond_Theatre_fire",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Benjamin_Tanner_-_The_Burning_of_the_Theatre_in_Richmond%2C_Virginia%2C_1811.jpg/330px-Benjamin_Tanner_-_The_Burning_of_the_Theatre_in_Richmond%2C_Virginia%2C_1811.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1845,
+      "text": "Ether anesthetic is used for childbirth for the first time by Dr. Crawford Long in Jefferson, Georgia.",
+      "url": "https://en.wikipedia.org/wiki/Diethyl_ether",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Diethyl-ether-3D-balls.png/330px-Diethyl-ether-3D-balls.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1943,
-      "text": "World War II: German warship Scharnhorst is sunk off Norway's North Cape after a battle against major Royal Navy forces.",
-      "url": "https://en.wikipedia.org/wiki/World_War_II",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1939,
+      "text": "Winter War: Finland holds off a Soviet attack in the Battle of Kelja.",
+      "url": "https://en.wikipedia.org/wiki/Winter_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg/330px-A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1991,
-      "text": "The Supreme Soviet of the Soviet Union meets and formally dissolves the Soviet Union, ending the Cold War.",
-      "url": "https://en.wikipedia.org/wiki/Supreme_Soviet_of_the_Soviet_Union",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Badge_of_the_Supreme_Soviet_of_the_Soviet_Union.svg/330px-Badge_of_the_Supreme_Soviet_of_the_Soviet_Union.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1996,
+      "text": "Taliban forces retake the strategic Bagram Airfield which solidifies their buffer zone around Kabul, Afghanistan.",
+      "url": "https://en.wikipedia.org/wiki/Taliban",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/330px-Flag_of_the_Taliban.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
