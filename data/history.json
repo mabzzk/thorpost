@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "month": 12,
-  "day": 27,
+  "day": 28,
   "events": [
     {
-      "year": 1845,
-      "text": "Ether anesthetic is used for childbirth for the first time by Dr. Crawford Long in Jefferson, Georgia.",
-      "url": "https://en.wikipedia.org/wiki/Diethyl_ether",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Diethyl-ether-3D-balls.png/330px-Diethyl-ether-3D-balls.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1832,
+      "text": "John C. Calhoun becomes the first Vice President of the United States to resign. He resigned after being elected Senator from South Carolina.",
+      "url": "https://en.wikipedia.org/wiki/John_C._Calhoun",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/George_Peter_Alexander_Healy_-_Portrait_of_John_C._Calhoun_%28ca._1845%29_-_Google_Art_Project_%28cropped%29.jpg/330px-George_Peter_Alexander_Healy_-_Portrait_of_John_C._Calhoun_%28ca._1845%29_-_Google_Art_Project_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1939,
-      "text": "Winter War: Finland holds off a Soviet attack in the Battle of Kelja.",
-      "url": "https://en.wikipedia.org/wiki/Winter_War",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg/330px-A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1908,
+      "text": "The 7.1 Mw Messina earthquake shakes Southern Italy with a maximum Mercalli intensity of XI (Extreme), killing between about 80,000.",
+      "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Underwood_%26_Underwood_%C2%A9_1906_No._10495_-_Messina_-_The_once_beautiful_Water-front_after_the_earthquake_dett.jpg/330px-Underwood_%26_Underwood_%C2%A9_1906_No._10495_-_Messina_-_The_once_beautiful_Water-front_after_the_earthquake_dett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1996,
-      "text": "Taliban forces retake the strategic Bagram Airfield which solidifies their buffer zone around Kabul, Afghanistan.",
-      "url": "https://en.wikipedia.org/wiki/Taliban",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/330px-Flag_of_the_Taliban.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1972,
+      "text": "The last scheduled day for induction into the military by the Selective Service System. Due to the fact that President Richard Nixon declared this day a national day of mourning due to former President Harry S Truman's death, approximately 300 men were not able to report due to most Federal offices being closed. Since the draft was not resumed in 1973, they were never drafted.",
+      "url": "https://en.wikipedia.org/wiki/Selective_Service_System",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Seal_of_the_Selective_Service_System.svg/330px-Seal_of_the_Selective_Service_System.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]
