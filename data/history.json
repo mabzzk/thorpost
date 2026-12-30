@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "month": 12,
-  "day": 29,
+  "day": 30,
   "events": [
     {
-      "year": 1860,
-      "text": "The launch of HMS Warrior, with her combination of screw propeller, iron hull and iron armour, renders all previous warships obsolete.",
-      "url": "https://en.wikipedia.org/wiki/HMS_Warrior_(1860)",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HMS_warriorjune20092.jpg/330px-HMS_warriorjune20092.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1890,
+      "text": "Following the Wounded Knee Massacre, the United States Army and Lakota warriors face off in the Drexel Mission Fight.",
+      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg/330px-Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1937,
-      "text": "The Irish Free State is replaced by a new state called Ireland with the adoption of a new constitution.",
-      "url": "https://en.wikipedia.org/wiki/Irish_Free_State",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1935,
+      "text": "The Italian Air Force bombs a Swedish Red Cross hospital during the Second Italo-Abyssinian War.",
+      "url": "https://en.wikipedia.org/wiki/Dolo_hospital_airstrike",
+      "thumbnail": "",
       "lang": "en"
     },
     {
-      "year": 1998,
-      "text": "Leaders of the Khmer Rouge apologize for the Cambodian genocide that claimed over one million lives.",
-      "url": "https://en.wikipedia.org/wiki/Khmer_Rouge",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Democratic_Kampuchea.svg/330px-Flag_of_Democratic_Kampuchea.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1993,
+      "text": "Israel establishes diplomatic relations with Vatican City and also upgrades to full diplomatic relations with Ireland.",
+      "url": "https://en.wikipedia.org/wiki/Diplomatic_recognition",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pedro_I_of_Brazil_and_Charles_Stuart_.jpg/330px-Pedro_I_of_Brazil_and_Charles_Stuart_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

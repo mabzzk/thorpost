@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "prices": [
     {
       "name": "Jernmalm (SGX)",
       "symbol": "TIO=F",
       "unit": "USD/t",
-      "price": 88.7,
+      "price": 88.5,
       "currency": "USD",
-      "change": -0.11,
-      "change_pct": -0.12
+      "change": -0.2,
+      "change_pct": -0.23
     },
     {
       "name": "Stål HRC (USA)",

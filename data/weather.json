@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "today": {
-    "date": "2026-12-29",
-    "symbol": "cloudy",
-    "temp_max": 4.6,
-    "temp_min": 1.2,
-    "wind_speed": 3.2,
-    "precipitation": 0.0
+    "date": "2026-12-30",
+    "symbol": "partlycloudy_day",
+    "temp_max": 0.7,
+    "temp_min": -2.3,
+    "wind_speed": 1.2,
+    "precipitation": 0.9
   },
   "tomorrow": {
-    "date": "2026-12-30",
-    "symbol": "heavyrain",
-    "temp_max": 5.2,
-    "temp_min": 0.1,
-    "wind_speed": 2.3,
-    "precipitation": 3.0
+    "date": "2026-12-31",
+    "symbol": "rain",
+    "temp_max": 2.8,
+    "temp_min": -0.3,
+    "wind_speed": 1.9,
+    "precipitation": 8.6
   },
   "water": {
-    "ocean": 3.8
+    "ocean": 3.2
   },
   "sun": {
     "sunrise": "09:14",
-    "sunset": "15:29"
+    "sunset": "15:30"
   },
-  "remark": "Overskyet, men rolig. Ta på en jakke og gå ut uansett, Thor.",
-  "thought": "Det finnes ikke dårlig vær — bare dårlige klær.",
+  "remark": "Litt av hvert fra himmelen i dag, men ingenting å klage over!",
+  "thought": "En god bok er som en god venn — alltid klar for deg.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-29"
+  "pollen_updated": "2026-12-30"
 }
