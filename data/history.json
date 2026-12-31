@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "month": 12,
-  "day": 30,
+  "day": 31,
   "events": [
     {
-      "year": 1890,
-      "text": "Following the Wounded Knee Massacre, the United States Army and Lakota warriors face off in the Drexel Mission Fight.",
-      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg/330px-Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1790,
+      "text": "Efimeris, the oldest Greek newspaper of which issues have survived till today, is published for the first time.",
+      "url": "https://en.wikipedia.org/wiki/Efimeris",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ephemeris_1790.png/330px-Ephemeris_1790.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1935,
-      "text": "The Italian Air Force bombs a Swedish Red Cross hospital during the Second Italo-Abyssinian War.",
-      "url": "https://en.wikipedia.org/wiki/Dolo_hospital_airstrike",
-      "thumbnail": "",
+      "year": 1951,
+      "text": "Cold War: The Marshall Plan expires after distributing more than US$13.3 billion in foreign aid to rebuild Western Europe.",
+      "url": "https://en.wikipedia.org/wiki/Cold_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NATO_vs._Warsaw_Pact_%281949-1990%29.svg/330px-NATO_vs._Warsaw_Pact_%281949-1990%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1993,
-      "text": "Israel establishes diplomatic relations with Vatican City and also upgrades to full diplomatic relations with Ireland.",
-      "url": "https://en.wikipedia.org/wiki/Diplomatic_recognition",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pedro_I_of_Brazil_and_Charles_Stuart_.jpg/330px-Pedro_I_of_Brazil_and_Charles_Stuart_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1994,
+      "text": "The First Chechen War: The Russian Ground Forces begin a New Year's storming of Grozny.",
+      "url": "https://en.wikipedia.org/wiki/First_Chechen_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Evstafiev-helicopter-shot-down.jpg/330px-Evstafiev-helicopter-shot-down.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

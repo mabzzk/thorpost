@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-30",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+          "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+          "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+          "image": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Det russiske skiforbundet slår fast at langrennsstjernen Aleksandr Bolsjunov ikke kommer seg på startstreken i verdenscupen denne vinteren.\nDet sier den russiske skipresidenten Dimitrij Svistsjov til nyhetsbyrået Tass ma",
           "url": "https://www.nrk.no/sport/russisk-nyhetsbyra_-bolsjunov-far-ikke-ga-verdenscup-denne-sesongen-etter-cas-beskjed-1.18091153",
           "image": "https://gfx.nrk.no/ZWW7VJqia3mF21UWaV3Akg7otPfGujAWgRGNv3ouVKaw.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "stories": [
-        {
-          "title": "Maskert mann dømt for væpnet ran av bingo",
-          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
-          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Kråkstad Johansen tangerte karrierebeste: – Det siste som manglet",
-          "summary": "I snøværet i Finland fikk de norske damene det tøft mot favorittene i kvinnenes sprint.\nSvenske Elvira Öberg bommet et skudd på stående, men vant foran franske Justine Braisaz-Bouchet. Polske Kamila Żuk tok den siste pal",
-          "url": "https://www.nrk.no/sport/krakstad-johansen-tangerte-karrierebeste_-_-det-siste-som-manglet-1.18090491",
-          "image": "https://gfx.nrk.no/dcNoT6_HdamsXzGLLmTUEAaOsPED_BjlM7e7iIfnv62Q.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Viking svarte Bodø/Glimt: Knuste Vålerenga i målfest",
-          "summary": "Viking måtte vinne mot Vålerenga for å henge med i gullkampen i eliteserien, og herjet med Vålerenga søndag kveld.\nAllerede til pause sto det 4-0, og de gulljagende fra Stavanger ga seg ikke før det sto 7-2 (!) på måltav",
-          "url": "https://www.nrk.no/sport/viking-svarte-bodo_glimt_-knuste-valerenga-i-malfest-1.18090584",
-          "image": "https://gfx.nrk.no/FSvVT5S8wuQ-Ci31zpXUDQTh3dCzYwKe-R0fMS0xlBzQ.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Hamilton-melding: – Kan ikke vente med å være ferdig",
-          "summary": "Lewis Hamilton (41) skulle gjerne allerede vært over med Formel 1-sesongen.\nDet sa den britiske stjernen etter sjetteplassen i Qatars Grand Prix søndag. Hamilton har gjennom hele sesongen vært vokal om tilstanden i Ferra",
-          "url": "https://www.nrk.no/sport/hamilton-melding_-_-kan-ikke-vente-med-a-vaere-ferdig-1.18090641",
-          "image": "https://gfx.nrk.no/9osd3LMXatmafL2D16Q8ggf57SNzfAxO_O6Swog2I3zA.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Forklarer tårene på TV: – Så lavt nede tror jeg ikke at jeg har vært før",
-          "summary": "Kasper Moen Flatla (27) fikk en utrolig opptur i Finland og da presset tårene på. Nå takker han kjæresten for støtten.",
-          "url": "https://www.nrk.no/sport/kasper-moen-flatla-forklarer-tarene-pa-tv_-_-sa-lavt-nede-tror-jeg-ikke-at-jeg-har-vaert-for-1.18089970",
-          "image": "https://gfx.nrk.no/J2Wv9BlLzs8fsYwkED_jhgBflsXlrd6fRkUE0DeEGBjw.jpg",
           "category": "Sport"
         }
       ]
