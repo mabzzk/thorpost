@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-31",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+          "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+          "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+          "image": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Det ble solgt 450.000 billetter til fotball-VM kvinner i løpet av tre og en halv time da salget startet tirsdag. Alle billettpakkene til vertsnasjonen Brasils kamper ble solgt i løpet av 90 minutter, melder Reuters.\nDen ",
           "url": "https://www.nrk.no/sport/rekordraskt-billettsalg-til-vm-1.18091801",
           "image": "https://gfx.nrk.no/zDGGDxUDqMNoOX5pNUafywONorRxf-l7bLMQESa_qkGg.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "stories": [
-        {
-          "title": "Maskert mann dømt for væpnet ran av bingo",
-          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
-          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Einar Hedegart tatt ut til verdenscupen - OL-vinner vraket",
-          "summary": "Til helgen er det verdenscup i skiskyting i Hochfilzen i Østerrike og i dag tok Skiskytterforbundet ut den norske troppen.\nDer er Einar Hedegart blant navnene. Hedegart imponerte i sesongåpningen på Geilo, vant sprinten ",
-          "url": "https://www.nrk.no/sport/einar-hedegart-tatt-ut-til-verdenscupen---ol-vinner-vraket-1.18090708",
-          "image": "https://gfx.nrk.no/BJduTOwQtEaGrJoJwW1JpQhIU8W43c_MO_b7y5URREtA.jpg",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Fredrik Aursnes glitret i comebacket for Benfica – to norske målpoeng",
-          "summary": "Andreas Schjelderup og Fredrik Aursnes hadde hver sin assist i Benficas 4-0-seier over Famalicao i portugisisk toppfotball mandag.\nKantspilleren Schjelderup hadde assist på ledermålet og bidro med flere gode innlegg i se",
-          "url": "https://www.nrk.no/sport/fredrik-aursnes-glitret-i-comebacket-for-benfica-_-to-norske-malpoeng-1.18091199",
-          "image": "https://gfx.nrk.no/Y2jXznHmkF4x1-y2OeOjBAS1IrECyP_3qYV_aC5gk4dw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Martin (21) våknet uten følelse i beinet",
-          "summary": "For åtte år siden ble Martin Ljosåk båret skrikende ut av brytehallen og våknet på sykehuset uten følelse i beinet. Med en delvis lam fot kom karrierens største seier i høst.",
-          "url": "https://www.nrk.no/sport/xl/martin-ljosak-_21_-vaknet-uten-folelse-i-beinet-_-hylles-etter-vm-bronse-i-bryting-1.18071753",
-          "image": "https://gfx.nrk.no/eOOpvNfvTz1ZIBEV-6VXQQaroV9t61dH1crHmHvYEolw.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Russisk nyhetsbyrå: Bolsjunov får ikke gå verdenscup denne sesongen etter CAS-beskjed",
-          "summary": "Det russiske skiforbundet slår fast at langrennsstjernen Aleksandr Bolsjunov ikke kommer seg på startstreken i verdenscupen denne vinteren.\nDet sier den russiske skipresidenten Dimitrij Svistsjov til nyhetsbyrået Tass ma",
-          "url": "https://www.nrk.no/sport/russisk-nyhetsbyra_-bolsjunov-far-ikke-ga-verdenscup-denne-sesongen-etter-cas-beskjed-1.18091153",
-          "image": "https://gfx.nrk.no/ZWW7VJqia3mF21UWaV3Akg7otPfGujAWgRGNv3ouVKaw.jpg",
           "category": "Sport"
         }
       ]

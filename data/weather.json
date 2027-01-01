@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "symbol": "cloudy",
-    "temp_max": 3.1,
-    "temp_min": 0.4,
-    "wind_speed": 3.4,
-    "precipitation": 15.7
+    "temp_max": 1.1,
+    "temp_min": 0.1,
+    "wind_speed": 2.6,
+    "precipitation": 0.7
   },
   "tomorrow": {
-    "date": "2027-01-01",
-    "symbol": "fog",
-    "temp_max": 1.5,
-    "temp_min": 0.4,
-    "wind_speed": 2.5,
-    "precipitation": 1.7
+    "date": "2027-01-02",
+    "symbol": "snow",
+    "temp_max": 1.0,
+    "temp_min": -1.7,
+    "wind_speed": 3.4,
+    "precipitation": 4.7
   },
   "water": {
-    "ocean": 3.7
+    "ocean": 4.3
   },
   "sun": {
-    "sunrise": "09:14",
-    "sunset": "15:31"
+    "sunrise": "09:13",
+    "sunset": "15:32"
   },
-  "remark": "Styrtregn! Perfekt dag for en god kopp kaffe og en god bok hjemme.",
-  "thought": "Skjønnhet finnes overalt — du trenger bare å stoppe opp og se.",
+  "remark": "Lett regn i dag. Paraply er lurt, men ikke la det ødelegge dagen.",
+  "thought": "Sjøen kaller på dem som lytter — og Larvik hører alltid.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2026-12-31"
+  "pollen_updated": "2027-01-01"
 }
