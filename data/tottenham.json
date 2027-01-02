@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "season": "2026-2027",
   "badge_url": "",
   "recent_results": [
@@ -93,6 +93,17 @@
     },
     {
       "pos": 4,
+      "team": "Leeds United FC",
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gd": 15,
+      "points": 33,
+      "is_spurs": false
+    },
+    {
+      "pos": 5,
       "team": "Liverpool FC",
       "played": 18,
       "won": 9,
@@ -100,17 +111,6 @@
       "lost": 3,
       "gd": 10,
       "points": 33,
-      "is_spurs": false
-    },
-    {
-      "pos": 5,
-      "team": "Leeds United FC",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "gd": 13,
-      "points": 30,
       "is_spurs": false
     },
     {
@@ -204,11 +204,11 @@
     {
       "pos": 14,
       "team": "Everton FC",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "gd": -7,
+      "lost": 8,
+      "gd": -9,
       "points": 19,
       "is_spurs": false
     },

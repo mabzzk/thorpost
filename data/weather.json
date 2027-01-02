@@ -1,30 +1,30 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "today": {
-    "date": "2027-01-01",
-    "symbol": "cloudy",
-    "temp_max": 1.1,
-    "temp_min": 0.1,
-    "wind_speed": 2.6,
-    "precipitation": 0.7
+    "date": "2027-01-02",
+    "symbol": "lightsnow",
+    "temp_max": 0.8,
+    "temp_min": 0.0,
+    "wind_speed": 3.4,
+    "precipitation": 3.0
   },
   "tomorrow": {
-    "date": "2027-01-02",
-    "symbol": "snow",
-    "temp_max": 1.0,
-    "temp_min": -1.7,
-    "wind_speed": 3.4,
-    "precipitation": 4.7
+    "date": "2027-01-03",
+    "symbol": "partlycloudy_day",
+    "temp_max": 0.0,
+    "temp_min": -3.8,
+    "wind_speed": 1.9,
+    "precipitation": 0.0
   },
   "water": {
-    "ocean": 4.3
+    "ocean": 4.5
   },
   "sun": {
     "sunrise": "09:13",
-    "sunset": "15:32"
+    "sunset": "15:34"
   },
   "remark": "Lett regn i dag. Paraply er lurt, men ikke la det ødelegge dagen.",
-  "thought": "Sjøen kaller på dem som lytter — og Larvik hører alltid.",
+  "thought": "Store drømmer starter med små skritt.",
   "pollen": [
     {
       "type": "Lite Eller Ingen Risiko For Helseeffekter.",
@@ -39,5 +39,5 @@
       "color": "#aaa"
     }
   ],
-  "pollen_updated": "2027-01-01"
+  "pollen_updated": "2027-01-02"
 }

@@ -1,27 +1,27 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "month": 1,
-  "day": 1,
+  "day": 2,
   "events": [
     {
-      "year": 1801,
-      "text": "The legislative union of Kingdom of Great Britain and Kingdom of Ireland is completed, and the United Kingdom of Great Britain and Ireland is proclaimed.",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Great_Britain",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1791,
+      "text": "Northwest Indian War: The Big Bottom massacre is committed by Lenape and Wyandot warriors in the Ohio Country, North America.",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Indian_War",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Treaty_of_Greenville.jpg/330px-Treaty_of_Greenville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1932,
-      "text": "The United States Post Office Department issues a set of 12 stamps commemorating the 200th anniversary of George Washington's birth.",
-      "url": "https://en.wikipedia.org/wiki/United_States_Post_Office_Department",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Seal_of_the_United_States_Post_Office_Department_%281837%E2%80%931970%29.svg/330px-Seal_of_the_United_States_Post_Office_Department_%281837%E2%80%931970%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1942,
+      "text": "The Federal Bureau of Investigation (FBI) obtains the conviction of 33 members of a German spy ring headed by Fritz Joubert Duquesne in the largest espionage case in United States history; Also known as the Duquesne Spy Ring.",
+      "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/New_seal_of_the_Federal_Bureau_of_Investigation.svg/330px-New_seal_of_the_Federal_Bureau_of_Investigation.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     },
     {
-      "year": 1987,
-      "text": "The Isleta Pueblo tribe elect Verna Williamson to be their first female governor.",
-      "url": "https://en.wikipedia.org/wiki/Pueblo_of_Isleta",
-      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/1625R_Isleta_Pueblo_Locator_Map.svg/330px-1625R_Isleta_Pueblo_Locator_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "year": 1975,
+      "text": "At the opening of a new railway line, a bomb blast at Samastipur, Bihar, India, fatally wounds Lalit Narayan Mishra, Minister of Railways.",
+      "url": "https://en.wikipedia.org/wiki/Samastipur",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Samastipur_Junction_Front.jpg/330px-Samastipur_Junction_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "lang": "en"
     }
   ]

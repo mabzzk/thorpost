@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "stories": [
     {
       "title": "Maskert mann dømt for væpnet ran av bingo",
@@ -38,6 +38,46 @@
     }
   ],
   "archive": [
+    {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "title": "Maskert mann dømt for væpnet ran av bingo",
+          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
+          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
+          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
+          "category": "Larvik"
+        },
+        {
+          "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+          "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+          "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+          "image": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+          "category": "Friidrett"
+        },
+        {
+          "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+          "image": "https://gfx.nrk.no/xwGvVbYJfnxLy1IH41T7yATGExjqLHSXtPmJvYY_HU2Q.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
+          "summary": "",
+          "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
+          "image": "https://gfx.nrk.no/yMMNU7QlbaWqoQmiS29Z4QndYWmzEuPYrXQUau7XzB6w.jpg",
+          "category": "Sport"
+        },
+        {
+          "title": "Solbergs Anaheim med seier i Canada",
+          "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i C",
+          "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+          "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+          "category": "Sport"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "stories": [
@@ -1166,46 +1206,6 @@
           "summary": "Lamine Yamal ble den store spilleren da Barcelona beseiret et Alexander Sørloth-løst Atlético Madrid. Det endte til slutt 2-1 på Camp Nou.\nDet spanske vidunderbarnet var sentral i de to første målene til Barca onsdag kve",
           "url": "https://www.nrk.no/sport/yamal-herjet-i-storkamp-_-sa-matte-han-ut-med-skade-1.18092301",
           "image": "https://gfx.nrk.no/jsalcgIEeYe9iQjZc8uJEAO-xkBYrbw5Xacbu58t91yw.jpg",
-          "category": "Sport"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "stories": [
-        {
-          "title": "Maskert mann dømt for væpnet ran av bingo",
-          "summary": "En 23 år gammel mann er dømt til ett år og to måneders fengsel etter at han ranet bingoen i Bø i Midt-Telemark kommune 17. august i år.",
-          "url": "https://www.nrk.no/vestfoldogtelemark/maskert-mann-domt-for-vaepnet-ran-av-bingo-1.18084333",
-          "image": "https://gfx.nrk.no/YJkkHZGuo_br_N3BSgD-Lg_av8xKHzipL37lkym4e21Q.jpg",
-          "category": "Larvik"
-        },
-        {
-          "title": "Enormt inntektshopp for Kjetil Knutsen – knuser landslagstrener Ståle Solbakken",
-          "summary": "Kjetil Knutsens Mesterliga-eventyr med Bodø/Glimt betaler godt. Skattelistene for 2025 viser at han tjente langt bedre enn landslagstrener Ståle Solbakken.",
-          "url": "https://www.nrk.no/sport/skattelistene_-det-er-enorme-inntektsforskjeller-for-stale-solbakken-og-kjetil-knutsen-1.18091865",
-          "image": "",
-          "category": "Friidrett"
-        },
-        {
-          "title": "Trøbbel for Norges største stjerne : – Slitt med det i hele år",
-          "summary": "Etter en kaotisk førsteomgang med både strafferedning og Wales-scoring, slo Norge kraftig tilbake. Dermed tok de et langt steg mot VM i Brasil.",
-          "url": "https://www.nrk.no/sport/trobbel-for-norges-storste-stjerne-_-_-slitt-med-det-i-hele-ar-1.18091757",
-          "image": "https://gfx.nrk.no/_iyrRl0jbDOfjf_iSO5wDAaGwzUSs_zTGKglIlmgF2PA.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Nord-Korea vinn og vinn: – Lett å tenke at noko kan ha skjedd",
-          "summary": "Dei har overraska norske stjerner og dominerer ungdomsfotballen fullstendig. Slik fungerer det lukka systemet bak suksessen til Nord-Korea.",
-          "url": "https://www.nrk.no/sport/nord-korea-vinn-og-vinn_-_-lett-a-tenke-at-noko-kan-ha-skjedd-1.18078252",
-          "image": "https://gfx.nrk.no/c4xkzRIDV5Jl68pqk2U3qQlqDZ29hYEEYWZHvkSgttPA.jpg",
-          "category": "Sport"
-        },
-        {
-          "title": "Rekordraskt billettsalg til VM",
-          "summary": "Det ble solgt 450.000 billetter til fotball-VM kvinner i løpet av tre og en halv time da salget startet tirsdag. Alle billettpakkene til vertsnasjonen Brasils kamper ble solgt i løpet av 90 minutter, melder Reuters.\nDen ",
-          "url": "https://www.nrk.no/sport/rekordraskt-billettsalg-til-vm-1.18091801",
-          "image": "https://gfx.nrk.no/zDGGDxUDqMNoOX5pNUafywONorRxf-l7bLMQESa_qkGg.jpg",
           "category": "Sport"
         }
       ]
